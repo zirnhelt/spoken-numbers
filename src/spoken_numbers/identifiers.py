@@ -1,4 +1,4 @@
-"""Hide identifiers (COP31, ESP32-C3, C-39, 2.0.0) so nothing reads them as quantities."""
+"""Hide identifiers (COP31, ESP32-C3, C-39, 2.0.0) and [stage tags] so nothing reads them as quantities."""
 
 from __future__ import annotations
 
@@ -38,20 +38,34 @@ def _decode(s: str) -> int:
     return int("".join(str("abcdefghij".index(c)) for c in s))
 
 
-def mask(text: str) -> tuple[str, list[str]]:
-    """Replace each identifier with a letters-only placeholder; return text and originals."""
-    saved: list[str] = []
+_TAG = re.compile(r"\[[^\]\n]*\]")  # stage directions: [pause:1200], [laughs]
 
-    def repl(m: re.Match[str]) -> str:
+
+def find_protected(text: str) -> list[tuple[int, int, str]]:
+    """(start, end, kind) for every span nothing may rewrite: kind is "identifier" or "tag"."""
+    found = [(m.start(), m.end(), "tag") for m in _TAG.finditer(text)]
+    for m in _IDENTIFIER.finditer(text):
         if m.group("suf") is not None and m.group("suf") in _NOT_ID_SUFFIX:
-            return m.group(0)
-        saved.append(m.group(0))
-        return _SENTINEL.format(_encode(len(saved) - 1))
+            continue
+        if not any(s <= m.start() < e for s, e, _ in found):
+            found.append((m.start(), m.end(), "identifier"))
+    return sorted(found)
 
-    return _IDENTIFIER.sub(repl, text), saved
+
+def mask(text: str) -> tuple[str, list[str]]:
+    """Replace each identifier and [tag] with a letters-only placeholder; return text and originals."""
+    saved: list[str] = []
+    out, last = [], 0
+    for start, end, _ in find_protected(text):
+        out.append(text[last:start])
+        saved.append(text[start:end])
+        out.append(_SENTINEL.format(_encode(len(saved) - 1)))
+        last = end
+    out.append(text[last:])
+    return "".join(out), saved
 
 
-def _spell(identifier: str) -> str:
+def spell(identifier: str) -> str:
     """COP31 -> 'C O P thirty-one'; letters spelled, digit runs read as numbers."""
     parts: list[str] = []
     for token in re.findall(r"[A-Za-z]|\d+|[#.]", identifier):
@@ -68,5 +82,7 @@ def _spell(identifier: str) -> str:
 
 def unmask(text: str, saved: list[str], policy: str) -> str:
     """Put identifiers back: verbatim ("leave") or spelled out ("spell")."""
-    render = (lambda s: s) if policy == "leave" else _spell
+    def render(original: str) -> str:
+        return original if policy == "leave" or original.startswith("[") else spell(original)
+
     return _SENTINEL_RE.sub(lambda m: render(saved[_decode(m.group(1))]), text)

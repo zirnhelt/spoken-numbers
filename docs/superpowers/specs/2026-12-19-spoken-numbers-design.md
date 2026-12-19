@@ -84,9 +84,11 @@ know are number phrases.
    written; `"spell"` restores "C O P thirty-one".
 2. **Rounding.** Quantities (plain, money, measurements) above `round_above`
    round to `sig_figs`. Never years, ordinals, times, dates, identifiers,
-   percentages. Add `hedge` unless a hedge word sits within the 2 preceding
-   words (about, nearly, almost, roughly, around, approximately, up to, over,
-   more than, less than, under, some).
+   percentages. Add `hedge` unless an approximating word sits within the 2
+   preceding words (about, roughly, around, approximately, some). After a
+   limit word (up to, over, more than, less than, under, nearly, almost) the
+   value stays exact: rounding would move the limit ("up to $175,000" is a
+   cap). *Amended 2026-12-19 during build; see ledger ruling.*
 3. **Negative sign.** "-2" (sign before a digit, not a range) → `negative_word`.
 
 ### Post-pass

@@ -10,6 +10,7 @@ seventy-three") or not at all.
 from __future__ import annotations
 
 import re
+from collections.abc import Sequence
 from decimal import ROUND_HALF_UP, Decimal
 
 from .options import Options
@@ -24,8 +25,10 @@ _TENS_PLURAL = {1: "tens", 2: "twenties", 3: "thirties", 4: "forties", 5: "fifti
 _SCALES = {"thousand": Decimal(10) ** 3, "million": Decimal(10) ** 6,
            "billion": Decimal(10) ** 9, "trillion": Decimal(10) ** 12}
 
-_HEDGES = ("about", "nearly", "almost", "roughly", "around", "approximately",
-           "up to", "over", "more than", "less than", "under", "some")
+# Already approximate: round freely, add no hedge.
+_APPROXIMATORS = ("about", "roughly", "around", "approximately", "some")
+# A limit: rounding would move it ("up to $175,000" is a cap, not an estimate), so keep it exact.
+_BOUNDS = ("up to", "over", "more than", "less than", "under", "nearly", "almost")
 # Before a noun phrase ("a $1.6 billion build") the hedge must read as an adverb.
 _DETERMINERS = frozenset("a an the this that its their his her our each".split())
 _ATTRIBUTIVE_HEDGE = {"about": "roughly"}
@@ -113,8 +116,8 @@ def _render_amount(value: Decimal, scale: str | None) -> str:
 
 
 class _Scanner:
-    def __init__(self, text: str, opts: Options) -> None:
-        self.text, self.opts, self.spans = text, opts, []
+    def __init__(self, text: str, opts: Options, protected: Sequence[tuple[int, int]]) -> None:
+        self.text, self.opts, self.protected, self.spans = text, opts, protected, []
 
     def _emit(self, m: re.Match[str], out: str, category: str, rule: str) -> str:
         if out != m.group(0):
@@ -122,6 +125,8 @@ class _Scanner:
         return out
 
     def __call__(self, m: re.Match[str]) -> str:
+        if any(m.start() < e and s < m.end() for s, e in self.protected):
+            return m.group(0)
         if m.group("fiscal"):
             return self._fiscal(m)
         if m.group("decade"):
@@ -163,8 +168,15 @@ class _Scanner:
         pre, scale = m.group("pre") or "", m.group("scale")
         value = Decimal(m.group("num").replace(",", "")) * (_SCALES[scale] if scale else 1)
 
+        prev = _prev_words(text, m.start())
+        joined = " ".join(prev)
+        bounded = any(joined.endswith(h) for h in _BOUNDS)
+        approximate = any(joined.endswith(h) or h in prev for h in _APPROXIMATORS)
+
         out_value, rule = value, ""
-        if opts.round_above is not None and value > opts.round_above:
+        if bounded:
+            pass
+        elif opts.round_above is not None and value > opts.round_above:
             out_value, rule = _round_sig(value, opts.sig_figs), "round-sig-figs"
         elif pre and opts.cents == "never" and "." in m.group("num"):
             out_value, rule = value.quantize(Decimal(1), rounding=ROUND_HALF_UP), "drop-cents"
@@ -178,9 +190,7 @@ class _Scanner:
             body = f"{opts.negative_word} {body}"
         hedge = ""
         if changed and opts.hedge:
-            prev = _prev_words(text, m.start())
-            joined = " ".join(prev)
-            if not any(joined.endswith(h) or h in prev for h in _HEDGES):
+            if not approximate:
                 attributive = bool(prev) and prev[-1] in _DETERMINERS
                 hedge = _ATTRIBUTIVE_HEDGE.get(opts.hedge, opts.hedge) if attributive else opts.hedge
         out = f"{hedge} {body}" if hedge else body
@@ -188,9 +198,14 @@ class _Scanner:
         return self._emit(m, out, category, rule or ("negative" if neg else "hyphen-scale"))
 
 
-def prepass(text: str, opts: Options) -> tuple[str, list[Span]]:
-    """Rewrite numbers we own (rounding, hedge, negatives, years, decades, fiscal ranges)."""
-    scanner = _Scanner(text, opts)
+def prepass(
+    text: str, opts: Options, protected: Sequence[tuple[int, int]] = ()
+) -> tuple[str, list[Span]]:
+    """Rewrite numbers we own (rounding, hedge, negatives, years, decades, fiscal ranges).
+
+    Matches overlapping a ``protected`` (start, end) range are left as written.
+    """
+    scanner = _Scanner(text, opts, protected)
     out = _SCAN.sub(scanner, text)
     # "an roughly" -> "a roughly": the article now precedes the hedge, not the number.
     out = re.sub(r"\b([Aa])n (roughly|about|nearly|around|approximately) ", r"\1 \2 ", out)

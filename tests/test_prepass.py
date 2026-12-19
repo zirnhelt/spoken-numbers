@@ -15,14 +15,19 @@ def pp(text, opts=D):
     [
         # rounding + hedge
         ("$176,917.50 for a pump", "about $180,000 for a pump"),
-        ("Nearly 415,000 customers", "Nearly 420,000 customers"),
+        ("Nearly 415,000 customers", "Nearly 415,000 customers"),
+        ("up to $175,000 for", "up to $175,000 for"),
+        ("more than 105,000 people", "more than 105,000 people"),
+        ("under 27,500 left", "under 27,500 left"),
+        ("about 141 million bushels", "about 140 million bushels"),
+        ("some 27,500 trees", "some 28,000 trees"),
         ("2.5 million people", "2.5 million people"),
         ("$8.3 million", "$8.3 million"),
         ("$192 million", "about $190 million"),
         ("€112 billion", "about €110 billion"),
         ("a $1.579 billion build", "a roughly $1.6 billion build"),
         ("worth $7,180,000, plus", "worth about $7.2 million, plus"),
-        ("up to $247,838.10 each", "up to $250,000 each"),
+        ("up to $247,838.10 each", "up to $247,838.10 each"),
         ("$50,000 at the start", "$50,000 at the start"),
         ("a 14,000-hectare farm", "a 14,000-hectare farm"),
         # left alone
