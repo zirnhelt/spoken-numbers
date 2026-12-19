@@ -40,13 +40,19 @@ twenty-seven, after the one thousand nine hundred and ninety s plan stalled."
 - **Rounding never changes a fact.**
   - Quantities above `round_above` round to `sig_figs` significant figures and
     gain a hedge: `$176,917.50` → "about $180,000".
-  - If the text already approximates ("about", "roughly", "around",
-    "approximately", "some"), no second hedge is added.
-  - After a limit ("up to", "under", "over", "more than", "less than",
-    "nearly", "almost") the value stays exact. "Up to $175,000" is a cap, and
-    "up to $180,000" would be a different cap.
+  - If the word right before the number already approximates ("about",
+    "roughly", "around", "approximately", "some"), no second hedge is added.
+  - After a limit ("up to", "at least", "at most", "under", "over", "above",
+    "below", "more than", "less than", "fewer than", "nearly", "almost",
+    "exceeding", "capped at", "maximum of", …) the value stays exact. "Up to
+    $175,000" is a cap, and "up to $180,000" would be a different cap.
+  - A range rounds as a unit with one hedge ("about 16,000 to 17,000"), or
+    stays exact if rounding would make both ends equal.
   - Years, ordinals, times, dates, identifiers and percentages are never rounded.
+- **Compounds are spoken, not rounded.** "a 14,000-hectare fire" → "a fourteen
+  thousand-hectare fire".
 - **Stage directions pass through.** `[pause:1200]` and `[laughs]` are left alone.
+- **Text with no digits comes back untouched**, byte for byte.
 
 ## Options
 
@@ -62,7 +68,7 @@ speak(text, Options.exact())     # never round
 | `round_above` | `10_000` | Round quantities above this. `None` disables rounding. |
 | `sig_figs` | `2` | Significant figures kept when rounding. |
 | `hedge` | `"about"` | Added when rounding changes a value. Before a noun phrase it becomes "roughly" ("a roughly $1.6 billion build"). `None` rounds without one. |
-| `cents` | `"drop_if_rounded"` | `"always"` keeps cents below `round_above`; `"never"` rounds every amount to the whole unit. |
+| `cents` | `"drop_if_rounded"` | Cents go when an amount is rounded. `"always"` never rounds an amount that has cents; `"never"` rounds every amount to the whole unit. |
 | `and_style` | `"british"` | "two hundred and fifty", or `"american"`: "two hundred fifty". |
 | `negative_word` | `"negative"` | Spoken for a leading minus: "negative two" or `"minus"`. |
 | `year_style` | `"paired"` | "twenty twenty-six", "nineteen oh five", "two thousand and five"; `"cardinal"` leaves years to voxnorm. |
@@ -93,7 +99,9 @@ spoken-numbers --explain "COP31 in 1973 cost \$192 million"
 ## What it doesn't do
 
 English only (voxnorm also speaks Chinese, Japanese and Korean; call it
-directly for those). No phone-number, maths, chemistry or SSML handling beyond
+directly for those). Shapes whose reading isn't settled are left as digits:
+scores and ties (`45-45`), bare ranges (`10-20`), slash dates (`12/19/2026`)
+and document numbers (`Regulation (EU) 2019/2088`). No phone-number, maths, chemistry or SSML handling beyond
 what voxnorm does. It rewrites TTS input. Keep the digits in your transcripts
 and captions.
 
