@@ -29,13 +29,13 @@ def pp(text, opts=D):
         ("worth $7,180,000, plus", "worth about $7.2 million, plus"),
         ("up to $247,838.10 each", "up to $247,838.10 each"),
         ("$50,000 at the start", "$50,000 at the start"),
-        ("a 14,000-hectare farm", "a 14,000-hectare farm"),
+        ("a 14,000-hectare farm", "a fourteen thousand-hectare farm"),
         # left alone
         ("38 per cent", "38 per cent"),
         ("up 38% this year", "up 38% this year"),
         ("5:30 p.m.", "5:30 p.m."),
         ("November 20th", "November 20th"),
-        ("a 93-year-old resident", "a 93-year-old resident"),
+        ("a 93-year-old resident", "a ninety-three-year-old resident"),
         ("call 250-398-8220 now", "call 250-398-8220 now"),
         # negative
         ("a low of -2 today", "a low of negative 2 today"),

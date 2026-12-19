@@ -13,6 +13,8 @@ import re
 from collections.abc import Sequence
 from decimal import ROUND_HALF_UP, Decimal
 
+import voxnorm
+
 from .options import Options
 from .span import Span
 
@@ -25,13 +27,18 @@ _TENS_PLURAL = {1: "tens", 2: "twenties", 3: "thirties", 4: "forties", 5: "fifti
 _SCALES = {"thousand": Decimal(10) ** 3, "million": Decimal(10) ** 6,
            "billion": Decimal(10) ** 9, "trillion": Decimal(10) ** 12}
 
-# Already approximate: round freely, add no hedge.
-_APPROXIMATORS = ("about", "roughly", "around", "approximately", "some")
+# Already approximate when it sits right before the number: round freely, add no hedge.
+_APPROXIMATORS = frozenset(("about", "roughly", "around", "approximately", "some"))
 # A limit: rounding would move it ("up to $175,000" is a cap, not an estimate), so keep it exact.
-_BOUNDS = ("up to", "over", "more than", "less than", "under", "nearly", "almost")
+_BOUNDS = ("up to", "over", "more than", "less than", "under", "nearly", "almost", "at least",
+           "at most", "fewer than", "no fewer than", "no more than", "not more than",
+           "not less than", "above", "below", "exceeding", "maximum of", "minimum of",
+           "capped at", "limit of")
 # Before a noun phrase ("a $1.6 billion build") the hedge must read as an adverb.
 _DETERMINERS = frozenset("a an the this that its their his her our each".split())
 _ATTRIBUTIVE_HEDGE = {"about": "roughly"}
+# Marks a hedge we inserted, so the article fix touches nothing else.
+_HEDGE_MARK = "\x00"
 
 # Words that make a 4-digit number a count, not a year ("2000 people").
 _COUNT_NOUNS = frozenset(
@@ -43,16 +50,23 @@ _COUNT_NOUNS = frozenset(
 # Words that make 1100-1899 a year ("since 1215"); 1900-2099 need none.
 _YEAR_CUES = frozenset("in since by from until till to of year circa c. around before after".split())
 
+_NUM = r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?"
+_NOT_AFTER = r"(?<![\w.,:/#])(?<!\w[-–])"
 _SCAN = re.compile(
-    r"(?P<fiscal>(?<![\w$€£.,/-])(?P<fy1>1[1-9]\d\d|20\d\d)[-–/](?P<fy2>\d{4}|\d{2})(?![\w%]|[.,]\d|[-–/]\d))"
+    r"(?P<fiscal>(?<![\w$€£.,/-])(?P<fy1>1[1-9]\d\d|20\d\d)(?P<fsep>[-–/])(?P<fy2>\d{4}|\d{2})"
+    r"(?![\w%]|[.,]\d|[-–/]\d))"
     r"|(?P<decade>(?<![\w$€£.,])(?P<dc>(?:1[1-9]|20)?\d0)s\b)"
-    r"|(?P<number>(?<![\w.,:/#])"
-    r"(?P<neg>[-−](?=\d))?"
+    rf"|(?P<compound>{_NOT_AFTER}(?P<cnum>{_NUM})(?=-[a-z]))"
+    rf"|(?P<number>{_NOT_AFTER}"
+    r"(?P<neg>[-−](?=(?:US|CA|C|AU)?[$€£]?\d))?"
     r"(?P<pre>(?:US|CA|C|AU)?[$€£])?"
-    r"(?P<num>\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
-    r"(?:(?P<hy>-)|\s)?(?P<scale>(?<=[-\s])(?:thousand|million|billion|trillion)\b)?"
+    rf"(?P<num>{_NUM})"
+    r"(?:(?:(?P<hy>-)|\s)(?P<scale>thousand|million|billion|trillion)\b)?"
     r"(?![\w]|[-–/]\w|:\d|[.,]\d))"
 )
+# Joins the two ends of a range: "15,500 to 16,700", "$12,345 – $67,891".
+_RANGE_JOIN = re.compile(r"\s+(?:to|–|—|-)\s+")
+_FISCAL_SLASH_CUES = frozenset("in from for the fiscal year by until to of during".split())
 
 
 def _words_0_99(n: int) -> str:
@@ -84,6 +98,12 @@ def _decade_words(token: str) -> str:
     if tens == 0:
         return "two-thousands" if century == 20 else f"{_words_0_99(century)}-hundreds"
     return f"{_words_0_99(century)}-{_TENS_PLURAL[tens]}"
+
+
+def _lead_words(text: str, end: int) -> str:
+    """Up to three lower-cased words right before ``end``; empty if punctuation intervenes."""
+    m = re.search(r"((?:[A-Za-z]+\s+){0,2}[A-Za-z]+)\s+$", text[:end])
+    return m.group(1).lower() if m else ""
 
 
 def _prev_words(text: str, end: int, n: int = 2) -> list[str]:
@@ -118,19 +138,28 @@ def _render_amount(value: Decimal, scale: str | None) -> str:
 class _Scanner:
     def __init__(self, text: str, opts: Options, protected: Sequence[tuple[int, int]]) -> None:
         self.text, self.opts, self.protected, self.spans = text, opts, protected, []
+        # Second ends of ranges already decided by their first end: start -> (value or None, ...).
+        self.range_plan: dict[int, Decimal | None] = {}
 
     def _emit(self, m: re.Match[str], out: str, category: str, rule: str) -> str:
-        if out != m.group(0):
-            self.spans.append(Span(m.group(0), m.start(), m.end(), category, out, rule))
+        clean = out.replace(_HEDGE_MARK, "")
+        if clean != m.group(0):
+            self.spans.append(Span(m.group(0), m.start(), m.end(), category, clean, rule))
         return out
 
+    def _protected(self, start: int, end: int) -> bool:
+        return any(start < e and s < end for s, e in self.protected)
+
     def __call__(self, m: re.Match[str]) -> str:
-        if any(m.start() < e and s < m.end() for s, e in self.protected):
+        if self._protected(m.start(), m.end()):
             return m.group(0)
         if m.group("fiscal"):
             return self._fiscal(m)
         if m.group("decade"):
             return self._emit(m, _decade_words(m.group("dc")), "decade", "decade-words")
+        if m.group("compound"):
+            # "14,000-hectare": spoken in full, never rounded ("a about 14,000-hectare" breaks it).
+            return self._emit(m, voxnorm.normalize(m.group("cnum"), lang="en"), "compound", "compound-words")
         return self._number(m)
 
     def _fiscal(self, m: re.Match[str]) -> str:
@@ -138,6 +167,11 @@ class _Scanner:
         y2 = (y1 // 100) * 100 + int(raw2) if len(raw2) == 2 else int(raw2)
         if not y1 < y2 <= y1 + 99 or (len(raw2) == 2 and raw2 == "00"):
             return m.group(0)  # not a forward range: leave it
+        if _next_word(self.text, m.end()) in _COUNT_NOUNS:
+            return m.group(0)  # "2010-15 units" is a count range
+        prev = _prev_words(self.text, m.start(), 1)
+        if m.group("fsep") == "/" and len(raw2) == 4 and not (prev and prev[0] in _FISCAL_SLASH_CUES):
+            return m.group(0)  # "Regulation (EU) 2019/2088" is a document number
         style = self.opts.and_style
         second = _words_0_99(y2 % 100) if len(raw2) == 2 else year_words(y2, style)
         return self._emit(m, f"{year_words(y1, style)} to {second}", "fiscal", "fiscal-range")
@@ -149,8 +183,35 @@ class _Scanner:
         y = int(num)
         if not 1100 <= y <= 2099 or _next_word(self.text, m.end()) in _COUNT_NOUNS:
             return False
-        return y >= 1900 or bool(_prev_words(self.text, m.start(), 1)) and \
-            _prev_words(self.text, m.start(), 1)[0] in _YEAR_CUES
+        prev = _prev_words(self.text, m.start(), 1)
+        return y >= 1900 or bool(prev) and prev[0] in _YEAR_CUES
+
+    @staticmethod
+    def _value(m: re.Match[str]) -> Decimal:
+        scale = m.group("scale")
+        return Decimal(m.group("num").replace(",", "")) * (_SCALES[scale] if scale else 1)
+
+    def _target(self, m: re.Match[str], value: Decimal) -> tuple[Decimal, str]:
+        """The value to speak and the rule that chose it, ignoring context words."""
+        opts, pre, num = self.opts, m.group("pre"), m.group("num")
+        if pre and "." in num and opts.cents == "always":
+            return value, ""
+        if opts.round_above is not None and value > opts.round_above:
+            return _round_sig(value, opts.sig_figs), "round-sig-figs"
+        if pre and "." in num and opts.cents == "never":
+            return value.quantize(Decimal(1), rounding=ROUND_HALF_UP), "drop-cents"
+        return value, ""
+
+    def _range_partner(self, m: re.Match[str]) -> re.Match[str] | None:
+        join = _RANGE_JOIN.match(self.text, m.end())
+        if not join:
+            return None
+        m2 = _SCAN.match(self.text, join.end())
+        if not m2 or not m2.group("number") or self._protected(m2.start(), m2.end()):
+            return None
+        if bool(m2.group("pre")) != bool(m.group("pre")) or self._is_year(m2):
+            return None
+        return m2
 
     def _number(self, m: re.Match[str]) -> str:
         text, opts = self.text, self.opts
@@ -163,39 +224,56 @@ class _Scanner:
             return self._emit(m, year_words(int(m.group("num")), opts.and_style), "year", "year-paired")
 
         neg = m.group("neg")
-        if neg and m.start() > 0 and text[m.start() - 1] not in " \t\n(":
+        if neg and m.start() > 0 and text[m.start() - 1] not in " \t\n(\"'":
             return m.group(0)
-        pre, scale = m.group("pre") or "", m.group("scale")
-        value = Decimal(m.group("num").replace(",", "")) * (_SCALES[scale] if scale else 1)
+        pre, scale, num = m.group("pre") or "", m.group("scale"), m.group("num")
+        value = self._value(m)
 
-        prev = _prev_words(text, m.start())
-        joined = " ".join(prev)
-        bounded = any(joined.endswith(h) for h in _BOUNDS)
-        approximate = any(joined.endswith(h) or h in prev for h in _APPROXIMATORS)
+        lead = _lead_words(text, m.start())
+        bounded = any(lead == b or lead.endswith(" " + b) for b in _BOUNDS)
+        approximate = lead.split()[-1] in _APPROXIMATORS if lead else False
 
-        out_value, rule = value, ""
-        if bounded:
-            pass
-        elif opts.round_above is not None and value > opts.round_above:
-            out_value, rule = _round_sig(value, opts.sig_figs), "round-sig-figs"
-        elif pre and opts.cents == "never" and "." in m.group("num"):
-            out_value, rule = value.quantize(Decimal(1), rounding=ROUND_HALF_UP), "drop-cents"
+        hedge_allowed = True
+        if m.start() in self.range_plan:  # second end of a range: decided with the first
+            planned = self.range_plan.pop(m.start())
+            out_value, rule = (value, "") if planned is None else (planned, "range")
+            hedge_allowed = False
+        elif bounded:
+            out_value, rule = value, ""
+        else:
+            out_value, rule = self._target(m, value)
+            partner = self._range_partner(m)
+            if partner is not None:
+                value2 = self._value(partner)
+                out2, _ = self._target(partner, value2)
+                if (out_value != value or out2 != value2) and out_value == out2:
+                    out_value, rule = value, ""  # rounding would collapse the range
+                    self.range_plan[partner.start()] = None
+                else:
+                    self.range_plan[partner.start()] = out2
+                    if out2 != value2 and out_value == value:
+                        rule = "range"  # hedge the range once, on its first end
 
         changed = out_value != value
-        if changed or (rule and "." in m.group("num")):
+        if changed or (rule and "." in num):
             body = pre + _render_amount(out_value, scale)
         else:
-            body = pre + m.group("num") + (f" {scale}" if scale else "")
+            body = pre + num + (f" {scale}" if scale else "")
         if neg:
             body = f"{opts.negative_word} {body}"
         hedge = ""
-        if changed and opts.hedge:
-            if not approximate:
-                attributive = bool(prev) and prev[-1] in _DETERMINERS
-                hedge = _ATTRIBUTIVE_HEDGE.get(opts.hedge, opts.hedge) if attributive else opts.hedge
-        out = f"{hedge} {body}" if hedge else body
+        if (changed or rule == "range") and hedge_allowed and opts.hedge and not approximate:
+            prev = _prev_words(text, m.start(), 1)
+            attributive = bool(prev) and prev[0] in _DETERMINERS
+            hedge = _ATTRIBUTIVE_HEDGE.get(opts.hedge, opts.hedge) if attributive else opts.hedge
+        out = f"{_HEDGE_MARK}{hedge} {body}" if hedge else body
         category = "money" if pre else ("negative" if neg and not changed else "number")
         return self._emit(m, out, category, rule or ("negative" if neg else "hyphen-scale"))
+
+
+def _fix_article(m: re.Match[str]) -> str:
+    article = "an" if m.group(2)[0].lower() in "aeiou" else "a"
+    return (article.capitalize() if m.group(1)[0].isupper() else article) + " " + m.group(2)
 
 
 def prepass(
@@ -207,6 +285,6 @@ def prepass(
     """
     scanner = _Scanner(text, opts, protected)
     out = _SCAN.sub(scanner, text)
-    # "an roughly" -> "a roughly": the article now precedes the hedge, not the number.
-    out = re.sub(r"\b([Aa])n (roughly|about|nearly|around|approximately) ", r"\1 \2 ", out)
-    return out, scanner.spans
+    # The article now precedes our hedge, not the number: "an $11 billion" -> "a roughly $11 billion".
+    out = re.sub(rf"\b([Aa]n?) {_HEDGE_MARK}(\w+)", _fix_article, out)
+    return out.replace(_HEDGE_MARK, ""), scanner.spans

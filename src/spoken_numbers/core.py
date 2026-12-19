@@ -13,6 +13,8 @@ from .span import Span
 
 def speak(text: str, options: Options | None = None) -> str:
     """Rewrite numbers in English text as words a TTS model reads cleanly."""
+    if not any(c.isdigit() for c in text):
+        return text  # nothing to speak; style passes never touch digit-free text
     opts = options or Options()
     protected = [(s, e) for s, e, _ in find_protected(text)]
     pre, _ = prepass(text, opts, protected)
