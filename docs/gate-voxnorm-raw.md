@@ -1,0 +1,1227 @@
+# voxnorm 0.6.0 raw output
+
+## comma_number (36)
+- `2026-12-08:103`
+  - in:  Take a 1,000-pound calf, which is ten hundredweight.
+  - out: Take a 1,000-pound calf, which is ten hundredweight.
+- `2026-12-12:59`
+  - in:  Average asking rent in B.C. was $2,381 in November, down 0.5 per cent from a year earlier, according to the Rentals.ca and Urbanation report released in early December.
+  - out: Average asking rent in B.C. was two thousand three hundred and eighty-one dollars in November, down zero point five per cent from a year earlier, according to the Rentals.ca and Urbanation report released in early December.
+- `2026-12-13:145`
+  - in:  The board's map came from nearly 1,000 datasets and 7.4 million records, and that's a lot of material to check against.
+  - out: The board's map came from nearly one thousand datasets and seven point four million records, and that's a lot of material to check against.
+- `2026-12-13:55`
+  - in:  TOI-2535 b is a giant hot Jupiter about 1,000 light-years away, circling its star every 8.25 days.
+  - out: TOI-2535 b is a giant hot Jupiter about one thousand light-years away, circling its star every eight point two five days.
+- `2026-12-15:31`
+  - in:  That commission manages a 1,500-acre greenbelt that runs through the community as both a public park and grazing land.
+  - out: That commission manages a 1,500-acre greenbelt that runs through the community as both a public park and grazing land.
+- `2026-12-15:47`
+  - in:  An industry study puts that pool at about 420, down from more than 1,000 in the early 2000s.
+  - out: An industry study puts that pool at about four hundred and twenty, down from more than one thousand in the early two thousand s.
+- `2026-12-16:21`
+  - in:  Her career covered official community plans and zoning bylaws, the rules that decide what gets built where in a town of about 1,900 people.
+  - out: Her career covered official community plans and zoning bylaws, the rules that decide what gets built where in a town of about one thousand nine hundred people.
+- `2026-12-16:29`
+  - in:  France24 reports that plumber Ragheb Abou Adan earns about $25 a week, borrowed $3,000 for repairs, and sleeps in a house without proper doors or finished walls.
+  - out: France two four reports that plumber Ragheb Abou Adan earns about twenty-five dollars a week, borrowed three thousand dollars for repairs, and sleeps in a house without proper doors or finished walls.
+- `2026-12-16:79`
+  - in:  Launch pricing starts at $5,299, and some outlets cite $4,999 for early backers.
+  - out: Launch pricing starts at five thousand two hundred and ninety-nine dollars, and some outlets cite four thousand nine hundred and ninety-nine dollars for early backers.
+- `2026-12-16:79`
+  - in:  The planned retail price is $9,299.
+  - out: The planned retail price is nine thousand two hundred and ninety-nine dollars.
+- `2026-12-16:79`
+  - in:  Add the nitrogen generator and the total is near $5,900.
+  - out: Add the nitrogen generator and the total is near five thousand nine hundred dollars.
+- `2026-12-16:79`
+  - in:  And backers have responded: the campaign has passed $10.7 million from 1,689 backers against a goal of about $100,000.
+  - out: And backers have responded: the campaign has passed ten point seven million dollars from one thousand six hundred and eighty-nine backers against a goal of about one hundred thousand dollars.
+- `2026-12-16:9`
+  - in:  Today we've got a $5,299 desktop metal printer on Kickstarter, a Yaskawa robot controller that won't restore without an emailed passcode, and a Vaio laptop revived with a home-built SSD.
+  - out: Today we've got a five thousand two hundred and ninety-nine dollars desktop metal printer on Kickstarter, a Yaskawa robot controller that won't restore without an emailed passcode, and a Vaio laptop revived with a home-built SSD.
+- `2026-12-17:143`
+  - in:  In Quesnel, Lhtako Gas was fined $800,000 over eight years for the leak.
+  - out: In Quesnel, Lhtako Gas was fined eight hundred thousand dollars over eight years for the leak.
+- `2026-12-17:22`
+  - in:  Lhtako Gas and Convenience Store Ltd., a First Nation-owned station, was ordered on December 10th to pay an $800,000 fine, spread over eight years.
+  - out: Lhtako Gas and Convenience Store Ltd., a First Nation-owned station, was ordered on December tenth to pay an eight hundred thousand dollars fine, spread over eight years.
+- `2026-12-17:22`
+  - in:  The Williams Lake Tribune reports the fine follows a leak of 105,000 litres of premium gasoline that polluted groundwater, soil, tap water and indoor air.
+  - out: The Williams Lake Tribune reports the fine follows a leak of one hundred and five thousand litres of premium gasoline that polluted groundwater, soil, tap water and indoor air.
+- `2026-12-17:50`
+  - in:  The plan would reach around 3,800 homes and more than 21,000 people.
+  - out: The plan would reach around three thousand eight hundred homes and more than twenty-one thousand people.
+- `2026-12-17:56`
+  - in:  Matawa Health Co-operative Inc. will receive up to $175,000 for a food sovereignty and wellness initiative.
+  - out: Matawa Health Co-operative Inc. will receive up to one hundred and seventy-five thousand dollars for a food sovereignty and wellness initiative.
+- `2026-12-17:9`
+  - in:  Today we've got Ottawa's Bill C-39 passing the Senate without a single amendment, and a Quesnel gas station fined $800,000 over a leaking tank.
+  - out: Today we've got Ottawa's Bill C-39 passing the Senate without a single amendment, and a Quesnel gas station fined eight hundred thousand dollars over a leaking tank.
+- `2026-12-18:115`
+  - in:  Brazil's environment minister reported 3,000 fires nationwide last month, nearly half in Amazonian states.
+  - out: Brazil's environment minister reported three thousand fires nationwide last month, nearly half in Amazonian states.
+- `2026-12-18:143`
+  - in:  Local reporting puts the whole package at about $10 million, and says it could double licensed supply from 4,070 megalitres to over 8,600.
+  - out: Local reporting puts the whole package at about ten million dollars, and says it could double licensed supply from four thousand and seventy megalitres to over eight thousand six hundred.
+- `2026-12-18:149`
+  - in:  The package also includes dredging the upland reservoir, with estimated annual operating costs of about $160,000.
+  - out: The package also includes dredging the upland reservoir, with estimated annual operating costs of about one hundred and sixty thousand dollars.
+- `2026-12-18:161`
+  - in:  Manitoba insurers received more than 30,000 claims after one storm.
+  - out: Manitoba insurers received more than thirty thousand claims after one storm.
+- `2026-12-18:33`
+  - in:  It was the third blast of strong wind that week, and it knocked out power to more than 250,000 homes and businesses.
+  - out: It was the third blast of strong wind that week, and it knocked out power to more than two hundred and fifty thousand homes and businesses.
+- `2026-12-18:39`
+  - in:  Mato Grosso, a Brazilian state, has created a 45,000-hectare jaguar refuge. eldeber.com.bo reports it completes a 3.5-million-hectare corridor with Bolivia's San Matías Reserve.
+  - out: Mato Grosso, a Brazilian state, has created a 45,000-hectare jaguar refuge. eldeber.com.bo reports it completes a 3.5-million-hectare corridor with Bolivia's San Matías Reserve.
+- `2026-12-18:39`
+  - in:  The project received $15 million from donors, and Panthera estimates around 1,000 jaguars live on the Brazilian side of the Pantanal.
+  - out: The project received fifteen million dollars from donors, and Panthera estimates around one thousand jaguars live on the Brazilian side of the Pantanal.
+- `2026-12-18:65`
+  - in:  Artist Karyn Olivier built Sit With It, a staircase of about 3,500 books in the lobby of the Parkway Central Library in Philadelphia, Dezeen reports.
+  - out: Artist Karyn Olivier built Sit With It, a staircase of about three thousand five hundred books in the lobby of the Parkway Central Library in Philadelphia, Dezeen reports.
+- `2026-12-18:83`
+  - in:  As of December 8th, the Quesnel Cariboo Observer reported council backed $50,000 in economic development funding amid the curtailment, after the city's request to the province for transition services.
+  - out: As of December eighth, the Quesnel Cariboo Observer reported council backed fifty thousand dollars in economic development funding amid the curtailment, after the city's request to the province for transition services.
+- `2026-12-18:87`
+  - in:  A 30,300-litre steel tank holds 27,500 litres usable.
+  - out: A 30,300-litre steel tank holds twenty-seven thousand five hundred litres usable.
+- `2026-12-19:23`
+  - in:  The city's $2,500 community grant helped pay for performers and food, and the chair of the BC Cowboy Hall of Fame committee says that support was essential.
+  - out: The city's two thousand five hundred dollars community grant helped pay for performers and food, and the chair of the BC Cowboy Hall of Fame committee says that support was essential.
+- `2026-12-19:27`
+  - in:  Williams Lake's Medieval Market sold 4,115 tickets over November 21st and 22nd at Lake City Secondary School, up from about 3,700 last year.
+  - out: Williams Lake's Medieval Market sold four thousand one hundred and fifteen tickets over November twenty-first and twenty-second at Lake City Secondary School, up from about three thousand seven hundred last year.
+- `2026-12-19:27`
+  - in:  Organizers estimate around 5,000 people came through, though they didn't count children 12 and under.
+  - out: Organizers estimate around five thousand people came through, though they didn't count children twelve and under.
+- `2026-12-19:57`
+  - in:  The Quesnel Community Foundation says its $50,000 challenge drive reached $247,838.10, including the anonymous donor's matching funds.
+  - out: The Quesnel Community Foundation says its fifty thousand dollars challenge drive reached two hundred and forty-seven thousand eight hundred and thirty-eight dollars and ten cents, including the anonymous donor's matching funds.
+- `2026-12-19:57`
+  - in:  Its president, Sandra Lewis, puts the new money at about $200,000.
+  - out: Its president, Sandra Lewis, puts the new money at about two hundred thousand dollars.
+- `2026-12-19:57`
+  - in:  The endowment now stands at $7,180,000, up from $100,000 when the foundation started in 2000.
+  - out: The endowment now stands at seven million one hundred and eighty thousand dollars, up from one hundred thousand dollars when the foundation started in two thousand.
+- `2026-12-19:57`
+  - in:  Income from the endowment goes out as local grants, and reached $240,000 last year.
+  - out: Income from the endowment goes out as local grants, and reached two hundred and forty thousand dollars last year.
+
+## decade (25)
+- `2026-10-15:118`
+  - in:  The Eagle Feather News piece says the Gordon and Muscowequan residential schools were running through much of the 1990s.
+  - out: The Eagle Feather News piece says the Gordon and Muscowequan residential schools were running through much of the one thousand nine hundred and ninety s.
+- `2026-10-15:120`
+  - in:  That framing challenges the story that residential schools all closed in the 1970s and 80s.
+  - out: That framing challenges the story that residential schools all closed in the one thousand nine hundred and seventy s and eighty s.
+- `2026-10-16:116`
+  - in:  The New York Times piece quotes Christopher Elmendorf, a land-use law professor at UC Davis, who says the Chamber is effectively asking for the growth California had in the 1960s.
+  - out: The New York Times piece quotes Christopher Elmendorf, a land-use law professor at UC Davis, who says the Chamber is effectively asking for the growth California had in the one thousand nine hundred and sixty s.
+- `2026-10-18:178`
+  - in:  NASA's Habitable Worlds Observatory is planned for the 2040s.
+  - out: NASA's Habitable Worlds Observatory is planned for the two thousand and forty s.
+- `2026-10-18:180`
+  - in:  So the test is in the 2040s, and the headline is this week.
+  - out: So the test is in the two thousand and forty s, and the headline is this week.
+- `2026-10-26:111`
+  - in:  Butler's point, as the Art Newspaper reports it, is that many artist-run spaces from the 1970s have closed as funding dropped, and the work they showed was the work most likely to cause a scandal.
+  - out: Butler's point, as the Art Newspaper reports it, is that many artist-run spaces from the one thousand nine hundred and seventy s have closed as funding dropped, and the work they showed was the work most likely to cause a scandal.
+- `2026-10-26:123`
+  - in:  Whatever the exact figures turn out to be, the number of places left to take a hit is smaller than it was in the 1980s.
+  - out: Whatever the exact figures turn out to be, the number of places left to take a hit is smaller than it was in the one thousand nine hundred and eighty s.
+- `2026-10-26:129`
+  - in:  Then the 1980s test is the right test.
+  - out: Then the one thousand nine hundred and eighty s test is the right test.
+- `2026-10-26:33`
+  - in:  Critical regionalism was celebrated in the 1980s for giving modern buildings local character.
+  - out: Critical regionalism was celebrated in the one thousand nine hundred and eighty s for giving modern buildings local character.
+- `2026-10-27:49`
+  - in:  Research also shows extreme day-to-night temperature swings have become more frequent since the 1980s.
+  - out: Research also shows extreme day-to-night temperature swings have become more frequent since the one thousand nine hundred and eighty s.
+- `2026-11-01:200`
+  - in:  Fossils collected from the same quarry in the 1950s were identified later too.
+  - out: Fossils collected from the same quarry in the one thousand nine hundred and fifty s were identified later too.
+- `2026-11-01:59`
+  - in:  It also helped identify fossils collected from the same quarry in the 1950s.
+  - out: It also helped identify fossils collected from the same quarry in the one thousand nine hundred and fifty s.
+- `2026-11-03:32`
+  - in:  FOI documents show the project was deemed too hazardous in the 1990s.
+  - out: FOI documents show the project was deemed too hazardous in the one thousand nine hundred and ninety s.
+- `2026-11-07:63`
+  - in:  Two people briefed on the decision told Al Jazeera they don't expect deliveries until the early 2030s.
+  - out: Two people briefed on the decision told Al Jazeera they don't expect deliveries until the early two thousand and thirty s.
+- `2026-11-08:144`
+  - in:  NASA said in 2023 that the mid-to-late 2030s is more likely, because of plutonium shortfalls for its power source.
+  - out: NASA said in two thousand and twenty-three that the mid-to-late two thousand and thirty s is more likely, because of plutonium shortfalls for its power source.
+- `2026-11-08:204`
+  - in:  The hundreds of reruns, the second team, a probe that may not fly before the mid-2030s.
+  - out: The hundreds of reruns, the second team, a probe that may not fly before the mid-2030s.
+- `2026-11-08:53`
+  - in:  Earth's rock record has a gap that geologists first noticed on several continents in the 1870s.
+  - out: Earth's rock record has a gap that geologists first noticed on several continents in the one thousand eight hundred and seventy s.
+- `2026-11-09:47`
+  - in:  Ofcom, the UK's communications regulator, has set out how it wants social media platforms to keep under-16s off their services.
+  - out: Ofcom, the UK's communications regulator, has set out how it wants social media platforms to keep under-16s off their services.
+- `2026-11-19:23`
+  - in:  Several elders in their 80s added to it too.
+  - out: Several elders in their eighty s added to it too.
+- `2026-11-21:56`
+  - in:  Kathy Shetler, who has been involved since the mid-1990s, says the city shipped 451 boxes in 2025, with about 50 more donated online.
+  - out: Kathy Shetler, who has been involved since the mid-1990s, says the city shipped four hundred and fifty-one boxes in two thousand and twenty-five, with about fifty more donated online.
+- `2026-12-01:133`
+  - in:  Travis Hopcott's family has been in the business since the late 1990s, and he's said the farm may have to shrink its bogs so they're easier to flood.
+  - out: Travis Hopcott's family has been in the business since the late one thousand nine hundred and ninety s, and he's said the farm may have to shrink its bogs so they're easier to flood.
+- `2026-12-14:44`
+  - in:  Boing Boing reports that Alois "Al" Dettlaff of Cudahy, Wisconsin, bought a collection of old films in the 1950s.
+  - out: Boing Boing reports that Alois "Al" Dettlaff of Cudahy, Wisconsin, bought a collection of old films in the one thousand nine hundred and fifty s.
+- `2026-12-14:70`
+  - in:  From there, a local group that's been at this since the 1970s.
+  - out: From there, a local group that's been at this since the one thousand nine hundred and seventy s.
+- `2026-12-14:73`
+  - in:  Williams Lake and District Seniors Activity Centre Society has been helping Cariboo seniors stay independent since the 1970s.
+  - out: Williams Lake and District Seniors Activity Centre Society has been helping Cariboo seniors stay independent since the one thousand nine hundred and seventy s.
+- `2026-12-15:47`
+  - in:  An industry study puts that pool at about 420, down from more than 1,000 in the early 2000s.
+  - out: An industry study puts that pool at about four hundred and twenty, down from more than one thousand in the early two thousand s.
+
+## decimal (37)
+- `2026-11-07:31`
+  - in:  The budget projects a federal deficit of $62.3 billion, or 1.8 per cent of GDP, for 2026-27, narrowing to $52.9 billion by 2030-31.
+  - out: The budget projects a federal deficit of sixty-two point three billion dollars, or one point eight per cent of GDP, for 2026-27, narrowing to fifty-two point nine billion dollars by 2030-31.
+- `2026-11-07:31`
+  - in:  Federal spending is projected above $602 billion in 2026-27, up 6.5 per cent on 2025-26.
+  - out: Federal spending is projected above six hundred and two billion dollars in 2026-27, up six point five per cent on 2025-26.
+- `2026-11-10:65`
+  - in:  The $6.5 billion we noted yesterday doesn't start flowing until 2027-28.
+  - out: The six point five billion dollars we noted yesterday doesn't start flowing until 2027-28.
+- `2026-11-17:53`
+  - in:  The USDA cut its 2026/27 U.S. corn yield estimate to 179.6 bushels an acre in its November 10th report, taking about 141 million bushels out of the projected crop.
+  - out: The USDA cut its 2026/27 U.S. corn yield estimate to one hundred and seventy-nine point six bushels an acre in its November tenth report, taking about one hundred and forty-one million bushels out of the projected crop.
+- `2026-12-01:57`
+  - in:  Cereals Canada expects exports above 28.8 million tonnes to 80 markets in 2026-27.
+  - out: Cereals Canada expects exports above twenty-eight point eight million tonnes to eighty markets in 2026-27.
+- `2026-12-02:43`
+  - in:  OctoPrint 2.0.0 is out.
+  - out: OctoPrint 2.0.0 is out.
+- `2026-12-02:43`
+  - in:  With version 2.0.0, plugins can add connectors for other ways to connect.
+  - out: With version 2.0.0, plugins can add connectors for other ways to connect.
+- `2026-12-02:53`
+  - in:  Cardputer HamOS is version 1.0.0 of an MIT-licensed firmware for the M5Stack Cardputer ADV.
+  - out: Cardputer HamOS is version 1.0.0 of an MIT-licensed firmware for the M five Stack Cardputer ADV.
+- `2026-12-06:118`
+  - in:  The study in Environmental Research Letters says human-caused warming made the forecast 2026-27 El Niño about 6.5 times more likely than in a preindustrial climate, and about 0.61 degrees stronger.
+  - out: The study in Environmental Research Letters says human-caused warming made the forecast 2026-27 El Niño about six point five times more likely than in a preindustrial climate, and about zero point six one degrees stronger.
+- `2026-12-08:99`
+  - in:  A University of Saskatchewan price-impact study puts the highest premiums for "V45" calves, the ones kept 45 days with extra booster vaccinations and a weaning period, at US$2.47 to $7.91 per hundredweight.
+  - out: A University of Saskatchewan price-impact study puts the highest premiums for "V four five" calves, the ones kept forty-five days with extra booster vaccinations and a weaning period, at two US dollars and forty-seven cents to seven dollars and ninety-one cents per hundredweight.
+- `2026-12-09:39`
+  - in:  Seeed Studio sells kits starting at $39.90 for a monochrome 4.26-inch display, which it says can run up to two years with updates every 15 minutes.
+  - out: Seeed Studio sells kits starting at thirty-nine dollars and ninety cents for a monochrome 4.26-inch display, which it says can run up to two years with updates every fifteen minutes.
+- `2026-12-11:121`
+  - in:  Lavenia Kaumaitotoya's 7.2-hectare farm was destroyed by fire, and her family hoped to replant in January.
+  - out: Lavenia Kaumaitotoya's 7.2-hectare farm was destroyed by fire, and her family hoped to replant in January.
+- `2026-12-12:23`
+  - in:  Environment Canada meteorologist Mike Gismondai put Quesnel at 7.3 degrees, against a normal high of minus 2, and Williams Lake at about 6.
+  - out: Environment Canada meteorologist Mike Gismondai put Quesnel at seven point three degrees, against a normal high of minus two, and Williams Lake at about six.
+- `2026-12-12:23`
+  - in:  Both fell short of the records set in 2014, which are 12.4 for Quesnel and 9.4 for Williams Lake.
+  - out: Both fell short of the records set in two thousand and fourteen, which are twelve point four for Quesnel and nine point four for Williams Lake.
+- `2026-12-12:59`
+  - in:  Average asking rent in B.C. was $2,381 in November, down 0.5 per cent from a year earlier, according to the Rentals.ca and Urbanation report released in early December.
+  - out: Average asking rent in B.C. was two thousand three hundred and eighty-one dollars in November, down zero point five per cent from a year earlier, according to the Rentals.ca and Urbanation report released in early December.
+- `2026-12-13:135`
+  - in:  The board also says the totals are weighted toward the Elk subbasin, which supplied 5.2 million of the 7.4 million records.
+  - out: The board also says the totals are weighted toward the Elk subbasin, which supplied five point two million of the seven point four million records.
+- `2026-12-13:139`
+  - in:  Montana Free Press reports 88 percent of selenium readings at four Lake Koocanusa sites, from 2019 to 2024, exceeded Montana's 0.8 microgram per litre standard.
+  - out: Montana Free Press reports eighty-eight percent of selenium readings at four Lake Koocanusa sites, from two thousand and nineteen to two thousand and twenty-four, exceeded Montana's zero point eight microgram per litre standard.
+- `2026-12-13:145`
+  - in:  The board's map came from nearly 1,000 datasets and 7.4 million records, and that's a lot of material to check against.
+  - out: The board's map came from nearly one thousand datasets and seven point four million records, and that's a lot of material to check against.
+- `2026-12-13:43`
+  - in:  One hedgehog, HH7, walked 4.07 kilometres in a single night, beating the old record of 3.1 kilometres.
+  - out: One hedgehog, HH seven, walked four point zero seven kilometres in a single night, beating the old record of three point one kilometres.
+- `2026-12-13:55`
+  - in:  TOI-2535 b is a giant hot Jupiter about 1,000 light-years away, circling its star every 8.25 days.
+  - out: TOI-2535 b is a giant hot Jupiter about one thousand light-years away, circling its star every eight point two five days.
+- `2026-12-13:89`
+  - in:  The fold change of about 0.52 appears in the write-ups, and outlets round the other figures differently.
+  - out: The fold change of about zero point five two appears in the write-ups, and outlets round the other figures differently.
+- `2026-12-15:119`
+  - in:  He pointed to $2.5 billion in support for the industry, and to the forest sector strategy, with $6.5 billion proposed in the 2026 budget.
+  - out: He pointed to two point five billion dollars in support for the industry, and to the forest sector strategy, with six point five billion dollars proposed in the two thousand and twenty-six budget.
+- `2026-12-15:39`
+  - in:  Mexico lost nearly $2.8 billion in live cattle exports between November 2024 and July 2026, according to the meat industry group Comecarne.
+  - out: Mexico lost nearly two point eight billion dollars in live cattle exports between November two thousand and twenty-four and July two thousand and twenty-six, according to the meat industry group Comecarne.
+- `2026-12-15:43`
+  - in:  Dagens Lantbruk's figures, compiled from the Swedish Board of Agriculture, show Sweden had nearly 8.04 million chickens in 2024, up 58.8 per cent from 2005.
+  - out: Dagens Lantbruk's figures, compiled from the Swedish Board of Agriculture, show Sweden had nearly eight point zero four million chickens in two thousand and twenty-four, up fifty-eight point eight per cent from two thousand and five.
+- `2026-12-15:43`
+  - in:  Cattle fell 12.1 per cent and pigs fell 26.1 per cent.
+  - out: Cattle fell twelve point one per cent and pigs fell twenty-six point one per cent.
+- `2026-12-15:45`
+  - in:  Between September 2025 and September 2026, fertilizer and soil-improvement prices rose 14.6 per cent, and energy and fuel rose 27.8 per cent, according to Dagens Lantbruk.
+  - out: Between September two thousand and twenty-five and September two thousand and twenty-six, fertilizer and soil-improvement prices rose fourteen point six per cent, and energy and fuel rose twenty-seven point eight per cent, according to Dagens Lantbruk.
+- `2026-12-15:55`
+  - in:  Mining.com reports Argentina raised annual mining concession fees by 33.1 per cent for 2027, effective December 10th.
+  - out: Mining.com reports Argentina raised annual mining concession fees by thirty-three point one per cent for two thousand and twenty-seven, effective December tenth.
+- `2026-12-15:55`
+  - in:  The exploration permit fee per 500-hectare unit rises from $55.76 to $74.21, which squeezes junior explorers.
+  - out: The exploration permit fee per 500-hectare unit rises from fifty-five dollars and seventy-six cents to seventy-four dollars and twenty-one cents, which squeezes junior explorers.
+- `2026-12-16:47`
+  - in:  He installed LineageOS 18.1, an alternative version of Android, and turned the device into a bedside alarm clock running his own software.
+  - out: He installed LineageOS eighteen point one, an alternative version of Android, and turned the device into a bedside alarm clock running his own software.
+- `2026-12-16:79`
+  - in:  And backers have responded: the campaign has passed $10.7 million from 1,689 backers against a goal of about $100,000.
+  - out: And backers have responded: the campaign has passed ten point seven million dollars from one thousand six hundred and eighty-nine backers against a goal of about one hundred thousand dollars.
+- `2026-12-17:56`
+  - in:  Canada and Ontario are putting up to $2.2 million into six Indigenous-led agri-food projects in Northern Ontario, announced December 15th, according to Small Farm Canada.
+  - out: Canada and Ontario are putting up to two point two million dollars into six Indigenous-led agri-food projects in Northern Ontario, announced December fifteenth, according to Small Farm Canada.
+- `2026-12-18:39`
+  - in:  Mato Grosso, a Brazilian state, has created a 45,000-hectare jaguar refuge. eldeber.com.bo reports it completes a 3.5-million-hectare corridor with Bolivia's San Matías Reserve.
+  - out: Mato Grosso, a Brazilian state, has created a 45,000-hectare jaguar refuge. eldeber.com.bo reports it completes a 3.5-million-hectare corridor with Bolivia's San Matías Reserve.
+- `2026-12-18:57`
+  - in:  Helmholtz-Zentrum Hereon researchers, publishing in Communications Earth & Environment, found North Sea offshore wind farms are moving up to 1.5 million tonnes of mud and its carbon each year.
+  - out: Helmholtz-Zentrum Hereon researchers, publishing in Communications Earth & Environment, found North Sea offshore wind farms are moving up to one point five million tonnes of mud and its carbon each year.
+- `2026-12-18:65`
+  - in:  The structure stands 9.5 feet at its highest point.
+  - out: The structure stands nine point five feet at its highest point.
+- `2026-12-18:99`
+  - in:  The Guardian reports a brigade of 21 core volunteers working with government firefighters and rangers across 1.2 million hectares of the Alter do Chão environmental protection area.
+  - out: The Guardian reports a brigade of twenty-one core volunteers working with government firefighters and rangers across one point two million hectares of the Alter do Chão environmental protection area.
+- `2026-12-19:35`
+  - in:  The Prince George acute care project at UHNBC is a $1.579 billion build with an 11-storey tower and 211 new beds, approved under the previous NDP government.
+  - out: The Prince George acute care project at UHNBC is a one point five seven nine billion dollars build with an 11-storey tower and two hundred and eleven new beds, approved under the previous NDP government.
+- `2026-12-19:57`
+  - in:  The Quesnel Community Foundation says its $50,000 challenge drive reached $247,838.10, including the anonymous donor's matching funds.
+  - out: The Quesnel Community Foundation says its fifty thousand dollars challenge drive reached two hundred and forty-seven thousand eight hundred and thirty-eight dollars and ten cents, including the anonymous donor's matching funds.
+
+## identifier (40)
+- `2026-11-29:104`
+  - in:  Euclid's wide-area survey searched millions of sources and flagged a quasar called J1504+6252.
+  - out: Euclid's wide-area survey searched millions of sources and flagged a quasar called J1504+6252.
+- `2026-11-29:154`
+  - in:  That's where the Sentinel-1 study lands.
+  - out: That's where the Sentinel-1 study lands.
+- `2026-11-29:51`
+  - in:  They call the hypothetical world Planet X2.
+  - out: They call the hypothetical world Planet X two.
+- `2026-12-02:101`
+  - in:  Volunteer electricians, tailors, luthiers, carpenters and a cutler work at shared tables with multimeters and cans of WD-40.
+  - out: Volunteer electricians, tailors, luthiers, carpenters and a cutler work at shared tables with multimeters and cans of WD-40.
+- `2026-12-02:43`
+  - in:  OctoPrint 2.0.0 is out.
+  - out: OctoPrint 2.0.0 is out.
+- `2026-12-02:43`
+  - in:  With version 2.0.0, plugins can add connectors for other ways to connect.
+  - out: With version 2.0.0, plugins can add connectors for other ways to connect.
+- `2026-12-02:47`
+  - in:  Each flap wheel carries 45 individually printed flaps, driven by a 28BYJ-48 stepper motor, with an ATtiny85 on each flap board.
+  - out: Each flap wheel carries forty-five individually printed flaps, driven by a twenty-eight BYJ-48 stepper motor, with an ATtiny eight five on each flap board.
+- `2026-12-02:47`
+  - in:  There's a provision for a BME280 sensor for temperature, pressure and humidity.
+  - out: There's a provision for a BME two eight zero sensor for temperature, pressure and humidity.
+- `2026-12-02:53`
+  - in:  Cardputer HamOS is version 1.0.0 of an MIT-licensed firmware for the M5Stack Cardputer ADV.
+  - out: Cardputer HamOS is version 1.0.0 of an MIT-licensed firmware for the M five Stack Cardputer ADV.
+- `2026-12-02:53`
+  - in:  That includes standalone FT8, FT4 and WSPR, LoRa-APRS, Meshtastic chat with phone bridging, offline maps, ADIF logging and CAT control for several radio brands.
+  - out: That includes standalone FT eight, FT four and WSPR, LoRa-APRS, Meshtastic chat with phone bridging, offline maps, ADIF logging and CAT control for several radio brands.
+- `2026-12-02:69`
+  - in:  EEVblog tore down the OWON ADS3500A, a 12-bit, 500 MHz oscilloscope that runs Android.
+  - out: EEVblog tore down the OWON ADS three five zero zero A, a 12-bit, five hundred megahertz oscilloscope that runs Android.
+- `2026-12-02:93`
+  - in:  Hackaday's builder wired an Arduino Nano into the OBD-1 diagnostic port on an XJ Cherokee's SBEC engine computer.
+  - out: Hackaday's builder wired an Arduino Nano into the OBD-1 diagnostic port on an XJ Cherokee's SBEC engine computer.
+- `2026-12-03:57`
+  - in:  Rbb24 quotes Christian Gaebler, who leads the HIV cure centre at Berlin's Charité hospital, saying two people in Berlin have been cured after stem-cell transplants for blood cancer, and that such cases are exceptional.
+  - out: Rbb two four quotes Christian Gaebler, who leads the HIV cure centre at Berlin's Charité hospital, saying two people in Berlin have been cured after stem-cell transplants for blood cancer, and that such cases are exceptional.
+- `2026-12-06:176`
+  - in:  Triple-negative breast cancer lacks the estrogen, progesterone and HER2 receptors that many standard drugs target.
+  - out: Triple-negative breast cancer lacks the estrogen, progesterone and HER two receptors that many standard drugs target.
+- `2026-12-06:25`
+  - in:  Two Northern Resident killer whales, A85, a 21-year-old female known as Cordero, and her seven-year-old son A121, known as Twilight, have been trapped in Wainwright Basin near Port Edward for several weeks.
+  - out: Two Northern Resident killer whales, A eight five, a twenty-one-year-old female known as Cordero, and her seven-year-old son A one two one, known as Twilight, have been trapped in Wainwright Basin near Port Edward for several weeks.
+- `2026-12-08:99`
+  - in:  A University of Saskatchewan price-impact study puts the highest premiums for "V45" calves, the ones kept 45 days with extra booster vaccinations and a weaning period, at US$2.47 to $7.91 per hundredweight.
+  - out: A University of Saskatchewan price-impact study puts the highest premiums for "V four five" calves, the ones kept forty-five days with extra booster vaccinations and a weaning period, at two US dollars and forty-seven cents to seven dollars and ninety-one cents per hundredweight.
+- `2026-12-09:35`
+  - in:  Each end uses an EBYTE E32 radio module and an ESP32-C3 small board, and the link sends a ping every five minutes to check that it's working.
+  - out: Each end uses an EBYTE E three two radio module and an ESP32-C3 small board, and the link sends a ping every five minutes to check that it's working.
+- `2026-12-09:37`
+  - in:  Salim Benbouziyane has published iaq-monitor on GitHub, a workshop air-quality monitor built on an ESP32-C6 board.
+  - out: Salim Benbouziyane has published iaq-monitor on GitHub, a workshop air-quality monitor built on an ESP32-C6 board.
+- `2026-12-09:37`
+  - in:  It reads dust, carbon dioxide, humidity and temperature with a Sensirion SEN66 sensor, shows an overall score on an e-paper display, and runs ESPHome, which feeds readings to Home Assistant, free home automation software.
+  - out: It reads dust, carbon dioxide, humidity and temperature with a Sensirion SEN six six sensor, shows an overall score on an e-paper display, and runs ESPHome, which feeds readings to Home Assistant, free home automation software.
+- `2026-12-09:39`
+  - in:  The foundation's president, Paulus Schoutsen, says it looks after more than 250 projects, according to simon42.com and other outlets.
+  - out: The foundation's president, Paulus Schoutsen, says it looks after more than two hundred and fifty projects, according to simon42.com and other outlets.
+- `2026-12-09:55`
+  - in:  Joshua Coleman built a clock from four IV-6 vacuum fluorescent tubes and a chip whose design traces back to 1973.
+  - out: Joshua Coleman built a clock from four IV-6 vacuum fluorescent tubes and a chip whose design traces back to one thousand nine hundred and seventy-three.
+- `2026-12-10:34`
+  - in:  Young Indigenous people from across the world went to COP31 in Türkiye this past November.
+  - out: Young Indigenous people from across the world went to COP three one in Türkiye this past November.
+- `2026-12-11:50`
+  - in:  The UN climate summit, COP31, ended without a final agreement among the parties.
+  - out: The UN climate summit, COP three one, ended without a final agreement among the parties.
+- `2026-12-13:43`
+  - in:  One hedgehog, HH7, walked 4.07 kilometres in a single night, beating the old record of 3.1 kilometres.
+  - out: One hedgehog, HH seven, walked four point zero seven kilometres in a single night, beating the old record of three point one kilometres.
+- `2026-12-13:51`
+  - in:  Now the interstellar comet 3I/ATLAS.
+  - out: Now the interstellar comet three I/ATLAS.
+- `2026-12-13:55`
+  - in:  TOI-2535 b is a giant hot Jupiter about 1,000 light-years away, circling its star every 8.25 days.
+  - out: TOI-2535 b is a giant hot Jupiter about one thousand light-years away, circling its star every eight point two five days.
+- `2026-12-16:127`
+  - in:  Dosdude1 designed his own drive for the smaller board, needed six layers to route it, and doubled the storage.
+  - out: Dosdude one designed his own drive for the smaller board, needed six layers to route it, and doubled the storage.
+- `2026-12-16:29`
+  - in:  France24 reports that plumber Ragheb Abou Adan earns about $25 a week, borrowed $3,000 for repairs, and sleeps in a house without proper doors or finished walls.
+  - out: France two four reports that plumber Ragheb Abou Adan earns about twenty-five dollars a week, borrowed three thousand dollars for repairs, and sleeps in a house without proper doors or finished walls.
+- `2026-12-16:35`
+  - in:  iFixit says a firm acting for Philips sent a copyright takedown notice to Amazon Web Services, its web host, over a PDF of the service manual for a Philips Volcano s5i ultrasound.
+  - out: iFixit says a firm acting for Philips sent a copyright takedown notice to Amazon Web Services, its web host, over a PDF of the service manual for a Philips Volcano s five i ultrasound.
+- `2026-12-16:39`
+  - in:  A group of Japanese companies says it has developed what it calls the world's first 3D-printed earthquake-resistant railway platform.
+  - out: A group of Japanese companies says it has developed what it calls the world's first three D-printed earthquake-resistant railway platform.
+- `2026-12-16:53`
+  - in:  Dosdude1, an electronics maker on YouTube, had a Sony Vaio P mini laptop whose solid-state drive failed.
+  - out: Dosdude one, an electronics maker on YouTube, had a Sony Vaio P mini laptop whose solid-state drive failed.
+- `2026-12-16:57`
+  - in:  Hackaday covers a printable cat cottage designed by Nicolas Barcet in OpenSCAD, a program where you describe 3D shapes in code.
+  - out: Hackaday covers a printable cat cottage designed by Nicolas Barcet in OpenSCAD, a program where you describe three D shapes in code.
+- `2026-12-16:59`
+  - in:  Pressing F2 or Delete opens a setup screen modeled on vintage PC BIOS menus.
+  - out: Pressing F two or Delete opens a setup screen modeled on vintage PC BIOS menus.
+- `2026-12-16:75`
+  - in:  New Atlas says SnowX's SnowPod has about the footprint of an A3 sheet.
+  - out: New Atlas says SnowX's SnowPod has about the footprint of an A three sheet.
+- `2026-12-16:75`
+  - in:  A 200-watt fiber laser melts metal powder one layer at a time, in 316L and 17-4PH stainless steel, with cobalt-chrome reserved for dental professionals.
+  - out: A 200-watt fiber laser melts metal powder one layer at a time, in three hundred and sixteen L and 17-4PH stainless steel, with cobalt-chrome reserved for dental professionals.
+- `2026-12-16:87`
+  - in:  The lock side is iFixit's case on the Yaskawa DX200 robot controller.
+  - out: The lock side is iFixit's case on the Yaskawa DX two zero zero robot controller.
+- `2026-12-17:115`
+  - in:  C-22 is a data law, and Doctor says it had no Indigenous consultation.
+  - out: C-22 is a data law, and Doctor says it had no Indigenous consultation.
+- `2026-12-17:15`
+  - in:  Ottawa passed Bill C-39 this week over First Nations objections, and B.C. dropped its guardrails on litigating land title, so today we're asking who holds the power when the rules move.
+  - out: Ottawa passed Bill C-39 this week over First Nations objections, and B.C. dropped its guardrails on litigating land title, so today we're asking who holds the power when the rules move.
+- `2026-12-17:46`
+  - in:  Animikii News River quotes Jeff Doctor, the company's impact strategist, telling The Narwhal there was "absolutely no Indigenous consultation" on Bill C-22.
+  - out: Animikii News River quotes Jeff Doctor, the company's impact strategist, telling The Narwhal there was "absolutely no Indigenous consultation" on Bill C-22.
+- `2026-12-17:9`
+  - in:  Today we've got Ottawa's Bill C-39 passing the Senate without a single amendment, and a Quesnel gas station fined $800,000 over a leaking tank.
+  - out: Today we've got Ottawa's Bill C-39 passing the Senate without a single amendment, and a Quesnel gas station fined eight hundred thousand dollars over a leaking tank.
+
+## integer (25)
+- `2026-12-17:15`
+  - in:  Quick weather check: out at Horsefly Lake this morning it's foggy and around minus 7, with a high of 3 and slight snow showers through the day.
+  - out: Quick weather check: out at Horsefly Lake this morning it's foggy and around minus seven, with a high of three and slight snow showers through the day.
+- `2026-12-17:15`
+  - in:  Across the Cariboo, 100 Mile House is around minus 6, Williams Lake around minus 7, Quesnel around minus 5, and Riske Creek around minus 9, all under overcast skies.
+  - out: Across the Cariboo, one hundred Mile House is around minus six, Williams Lake around minus seven, Quesnel around minus five, and Riske Creek around minus nine, all under overcast skies.
+- `2026-12-17:28`
+  - in:  From the groundwater to the lakes. 100 Mile Free Press reports that South Cariboo Search and Rescue is warning people about the ice this winter.
+  - out: From the groundwater to the lakes. one hundred Mile Free Press reports that South Cariboo Search and Rescue is warning people about the ice this winter.
+- `2026-12-18:115`
+  - in:  The government deployed more than 600 personnel, bulldozers and 18 aircraft.
+  - out: The government deployed more than six hundred personnel, bulldozers and eighteen aircraft.
+- `2026-12-18:127`
+  - in:  Graduate student Dawson Carney keeps the speed between 15 and 20 miles an hour, past burned lodgepole pine from a fire six years earlier.
+  - out: Graduate student Dawson Carney keeps the speed between fifteen and twenty miles an hour, past burned lodgepole pine from a fire six years earlier.
+- `2026-12-18:15`
+  - in:  Out at Horsefly Lake this morning it's overcast and around minus two, with a high of 2 and heavy snow showers through the day.
+  - out: Out at Horsefly Lake this morning it's overcast and around minus two, with a high of two and heavy snow showers through the day.
+- `2026-12-18:15`
+  - in:  Across the Cariboo, 100 Mile House is around minus one under clear skies, Williams Lake is minus six with fog, Quesnel is minus two and clear, and Alexis Creek is minus four, mainly clear.
+  - out: Across the Cariboo, one hundred Mile House is around minus one under clear skies, Williams Lake is minus six with fog, Quesnel is minus two and clear, and Alexis Creek is minus four, mainly clear.
+- `2026-12-18:159`
+  - in:  A Cariboo town like Williams Lake, Quesnel or 100 Mile House faces the same choice Peachland faces.
+  - out: A Cariboo town like Williams Lake, Quesnel or one hundred Mile House faces the same choice Peachland faces.
+- `2026-12-18:33`
+  - in:  Global News reports gusts near 160 kilometres an hour.
+  - out: Global News reports gusts near one hundred and sixty kilometres an hour.
+- `2026-12-18:35`
+  - in:  The site sits about 61 miles downriver from Lees Ferry, in northern Arizona.
+  - out: The site sits about sixty-one miles downriver from Lees Ferry, in northern Arizona.
+- `2026-12-18:99`
+  - in:  Indigenous and riverine communities have formed 12 more brigades in the lower Tapajós region in recent years.
+  - out: Indigenous and riverine communities have formed twelve more brigades in the lower Tapajós region in recent years.
+- `2026-12-19:105`
+  - in:  Provincial guidance also says a council member who wants a different seat in a by-election has to resign within 14 days of the Chief Election Officer's appointment.
+  - out: Provincial guidance also says a council member who wants a different seat in a by-election has to resign within fourteen days of the Chief Election Officer's appointment.
+- `2026-12-19:121`
+  - in:  We took up 108 Mile Ranch water on Friday, so this is only the decision record.
+  - out: We took up one hundred and eight Mile Ranch water on Friday, so this is only the decision record.
+- `2026-12-19:127`
+  - in:  Homes may exceed 80 PSI, and then a pressure-reducing valve is required under the BC Plumbing Code, at the owner's expense.
+  - out: Homes may exceed eighty PSI, and then a pressure-reducing valve is required under the BC Plumbing Code, at the owner's expense.
+- `2026-12-19:135`
+  - in:  The request doesn't name Williams Lake, Quesnel or 100 Mile House.
+  - out: The request doesn't name Williams Lake, Quesnel or one hundred Mile House.
+- `2026-12-19:15`
+  - in:  Out at Horsefly Lake this morning it's slight snow and around minus 8, with a high of minus 3 today.
+  - out: Out at Horsefly Lake this morning it's slight snow and around minus eight, with a high of minus three today.
+- `2026-12-19:15`
+  - in:  Across the Cariboo, 100 Mile House is around minus 12 with partly cloudy skies, Williams Lake is minus 12 in fog so take the highway slowly, Quesnel is minus 7 under overcast, and Redstone is minus 10 with clear skies.
+  - out: Across the Cariboo, one hundred Mile House is around minus twelve with partly cloudy skies, Williams Lake is minus twelve in fog so take the highway slowly, Quesnel is minus seven under overcast, and Redstone is minus ten with clear skies.
+- `2026-12-19:29`
+  - in:  Grade 5 and 6 students at Marie Sharpe Elementary are trying to date the Williams Lake Trail Riders indoor arena.
+  - out: Grade five and six students at Marie Sharpe Elementary are trying to date the Williams Lake Trail Riders indoor arena.
+- `2026-12-19:31`
+  - in:  The average long-term care wait rose three per cent to 135 days.
+  - out: The average long-term care wait rose three per cent to one hundred and thirty-five days.
+- `2026-12-19:31`
+  - in:  Assisted living waits reached 183 days, an increase of about nine per cent.
+  - out: Assisted living waits reached one hundred and eighty-three days, an increase of about nine per cent.
+- `2026-12-19:41`
+  - in:  The circle is 24 kilometres across, centred on Boitanio Park.
+  - out: The circle is twenty-four kilometres across, centred on Boitanio Park.
+- `2026-12-19:41`
+  - in:  It's one of close to 100 counts in B.C., including ones in 100 Mile House and Quesnel.
+  - out: It's one of close to one hundred counts in B.C., including ones in one hundred Mile House and Quesnel.
+- `2026-12-19:47`
+  - in:  Quesnel's Board of Education has sent a letter to students, staff and families saying School District 28 keeps its resources and policy 318 in place after the SOGI 123 removal.
+  - out: Quesnel's Board of Education has sent a letter to students, staff and families saying School District twenty-eight keeps its resources and policy three hundred and eighteen in place after the SOGI one hundred and twenty-three removal.
+- `2026-12-19:49`
+  - in:  The Quesnel Cariboo Observer adds how SOGI 123 ended: the ARC Foundation administered the resources, and it lost its contract with the government last summer, which effectively ended SOGI as an active program.
+  - out: The Quesnel Cariboo Observer adds how SOGI one hundred and twenty-three ended: the ARC Foundation administered the resources, and it lost its contract with the government last summer, which effectively ended SOGI as an active program.
+- `2026-12-19:67`
+  - in:  Farther south, in Cranbrook, the city cleaned up illegal dumping along Joseph Creek behind businesses on Highway 3, working with its Public Works crew, the Ministry of Environment and the Fresh Start Collaborative Society.
+  - out: Farther south, in Cranbrook, the city cleaned up illegal dumping along Joseph Creek behind businesses on Highway three, working with its Public Works crew, the Ministry of Environment and the Fresh Start Collaborative Society.
+
+## measurement (28)
+- `2026-11-06:111`
+  - in:  Three 20-year-olds had a planning tool and still summited at 7:30 pm with too little food.
+  - out: Three twenty-year-olds had a planning tool and still summited at seven thirty p m with too little food.
+- `2026-12-02:69`
+  - in:  EEVblog tore down the OWON ADS3500A, a 12-bit, 500 MHz oscilloscope that runs Android.
+  - out: EEVblog tore down the OWON ADS three five zero zero A, a 12-bit, five hundred megahertz oscilloscope that runs Android.
+- `2026-12-06:25`
+  - in:  Two Northern Resident killer whales, A85, a 21-year-old female known as Cordero, and her seven-year-old son A121, known as Twilight, have been trapped in Wainwright Basin near Port Edward for several weeks.
+  - out: Two Northern Resident killer whales, A eight five, a twenty-one-year-old female known as Cordero, and her seven-year-old son A one two one, known as Twilight, have been trapped in Wainwright Basin near Port Edward for several weeks.
+- `2026-12-07:25`
+  - in:  The 52-year-old education assistant watched the finale at the Masset Community Hall with about 300 people, standing room only.
+  - out: The fifty-two-year-old education assistant watched the finale at the Masset Community Hall with about three hundred people, standing room only.
+- `2026-12-08:103`
+  - in:  Take a 1,000-pound calf, which is ten hundredweight.
+  - out: Take a 1,000-pound calf, which is ten hundredweight.
+- `2026-12-08:87`
+  - in:  Kathy Larson, a University of Saskatchewan researcher, put a fall 2025 scenario on the table: a loss of $203 per head when prices fell during the 45-day feeding period.
+  - out: Kathy Larson, a University of Saskatchewan researcher, put a fall two thousand and twenty-five scenario on the table: a loss of two hundred and three dollars per head when prices fell during the forty-five-day feeding period.
+- `2026-12-09:39`
+  - in:  Seeed Studio sells kits starting at $39.90 for a monochrome 4.26-inch display, which it says can run up to two years with updates every 15 minutes.
+  - out: Seeed Studio sells kits starting at thirty-nine dollars and ninety cents for a monochrome 4.26-inch display, which it says can run up to two years with updates every fifteen minutes.
+- `2026-12-09:45`
+  - in:  The company says it caught one AI company hitting its servers a million times in a single 24-hour period, and it handles billions of bot requests a year.
+  - out: The company says it caught one AI company hitting its servers a million times in a single twenty-four-hour period, and it handles billions of bot requests a year.
+- `2026-12-09:49`
+  - in:  The 12-inch convertible has modular ports, easy repairs and upgradeability, and new Intel Wildcat Lake chips for better battery life.
+  - out: The 12-inch convertible has modular ports, easy repairs and upgradeability, and new Intel Wildcat Lake chips for better battery life.
+- `2026-12-09:55`
+  - in:  Old clock chips count time from the 60-cycle hum of mains power.
+  - out: Old clock chips count time from the 60-cycle hum of mains power.
+- `2026-12-09:55`
+  - in:  A microcontroller makes the 60-cycle reference instead, Hackaday reports.
+  - out: A microcontroller makes the 60-cycle reference instead, Hackaday reports.
+- `2026-12-10:165`
+  - in:  Miskokomon argued a permanent capital pool could close a $349-billion infrastructure gap.
+  - out: Miskokomon argued a permanent capital pool could close a $349-billion infrastructure gap.
+- `2026-12-11:121`
+  - in:  Lavenia Kaumaitotoya's 7.2-hectare farm was destroyed by fire, and her family hoped to replant in January.
+  - out: Lavenia Kaumaitotoya's 7.2-hectare farm was destroyed by fire, and her family hoped to replant in January.
+- `2026-12-11:127`
+  - in:  Thinning takes fuel out of the path, and Logan Lake's 500-metre ring of thinned forest was in place before the fire came.
+  - out: Thinning takes fuel out of the path, and Logan Lake's 500-metre ring of thinned forest was in place before the fire came.
+- `2026-12-11:62`
+  - in:  The Tyee reports that Squamish has rejected a $142-million LNG deal, holding out against a company the Tyee describes as a goliath with lawyers all over it.
+  - out: The Tyee reports that Squamish has rejected a $142-million LNG deal, holding out against a company the Tyee describes as a goliath with lawyers all over it.
+- `2026-12-12:63`
+  - in:  For 65 years, Parks Canada and the Canadian military have used 105-millimetre howitzers to blast avalanches off slopes at Rogers Pass, keeping the Trans-Canada Highway and the railway open in winter.
+  - out: For sixty-five years, Parks Canada and the Canadian military have used 105-millimetre howitzers to blast avalanches off slopes at Rogers Pass, keeping the Trans-Canada Highway and the railway open in winter.
+- `2026-12-15:31`
+  - in:  That commission manages a 1,500-acre greenbelt that runs through the community as both a public park and grazing land.
+  - out: That commission manages a 1,500-acre greenbelt that runs through the community as both a public park and grazing land.
+- `2026-12-15:55`
+  - in:  The exploration permit fee per 500-hectare unit rises from $55.76 to $74.21, which squeezes junior explorers.
+  - out: The exploration permit fee per 500-hectare unit rises from fifty-five dollars and seventy-six cents to seventy-four dollars and twenty-one cents, which squeezes junior explorers.
+- `2026-12-16:23`
+  - in:  Dauphin RCMP have identified 42-year-old Adam Weed of Edmonton in two gift-card incidents, at stores in Dauphin and Gilbert Plains, Manitoba.
+  - out: Dauphin RCMP have identified forty-two-year-old Adam Weed of Edmonton in two gift-card incidents, at stores in Dauphin and Gilbert Plains, Manitoba.
+- `2026-12-16:31`
+  - in:  Another manual covers a 12-volt electric resistance heating element for a self-made heater or cooker.
+  - out: Another manual covers a 12-volt electric resistance heating element for a self-made heater or cooker.
+- `2026-12-16:75`
+  - in:  A 200-watt fiber laser melts metal powder one layer at a time, in 316L and 17-4PH stainless steel, with cobalt-chrome reserved for dental professionals.
+  - out: A 200-watt fiber laser melts metal powder one layer at a time, in three hundred and sixteen L and 17-4PH stainless steel, with cobalt-chrome reserved for dental professionals.
+- `2026-12-17:58`
+  - in:  IndigiNews reports this is the fourth year of a multi-year drought cycle across the 200-kilometre Okanagan watershed, in the homelands of the syilx Okanagan people.
+  - out: IndigiNews reports this is the fourth year of a multi-year drought cycle across the 200-kilometre Okanagan watershed, in the homelands of the syilx Okanagan people.
+- `2026-12-18:39`
+  - in:  Mato Grosso, a Brazilian state, has created a 45,000-hectare jaguar refuge. eldeber.com.bo reports it completes a 3.5-million-hectare corridor with Bolivia's San Matías Reserve.
+  - out: Mato Grosso, a Brazilian state, has created a 45,000-hectare jaguar refuge. eldeber.com.bo reports it completes a 3.5-million-hectare corridor with Bolivia's San Matías Reserve.
+- `2026-12-18:47`
+  - in:  CBC reports those fires destroyed hundreds of buildings and killed an 80-year-old woman.
+  - out: CBC reports those fires destroyed hundreds of buildings and killed an eighty-year-old woman.
+- `2026-12-18:59`
+  - in:  The 30-year Ganges water-sharing treaty between India and Bangladesh expired on December 12th.
+  - out: The thirty-year Ganges water-sharing treaty between India and Bangladesh expired on December twelfth.
+- `2026-12-18:87`
+  - in:  A 30,300-litre steel tank holds 27,500 litres usable.
+  - out: A 30,300-litre steel tank holds twenty-seven thousand five hundred litres usable.
+- `2026-12-18:87`
+  - in:  A diesel pump with a 17-hour fuel supply pushes water to sprinklers around the property.
+  - out: A diesel pump with a seventeen-hour fuel supply pushes water to sprinklers around the property.
+- `2026-12-19:35`
+  - in:  The Prince George acute care project at UHNBC is a $1.579 billion build with an 11-storey tower and 211 new beds, approved under the previous NDP government.
+  - out: The Prince George acute care project at UHNBC is a one point five seven nine billion dollars build with an 11-storey tower and two hundred and eleven new beds, approved under the previous NDP government.
+
+## money (39)
+- `2026-11-07:31`
+  - in:  The budget projects a federal deficit of $62.3 billion, or 1.8 per cent of GDP, for 2026-27, narrowing to $52.9 billion by 2030-31.
+  - out: The budget projects a federal deficit of sixty-two point three billion dollars, or one point eight per cent of GDP, for 2026-27, narrowing to fifty-two point nine billion dollars by 2030-31.
+- `2026-11-07:31`
+  - in:  Federal spending is projected above $602 billion in 2026-27, up 6.5 per cent on 2025-26.
+  - out: Federal spending is projected above six hundred and two billion dollars in 2026-27, up six point five per cent on 2025-26.
+- `2026-11-10:65`
+  - in:  The $6.5 billion we noted yesterday doesn't start flowing until 2027-28.
+  - out: The six point five billion dollars we noted yesterday doesn't start flowing until 2027-28.
+- `2026-11-21:100`
+  - in:  Municipal transfers were cut by $10 million in the 2026/27 budget, from $218 million to $208 million, and mayors criticised that.
+  - out: Municipal transfers were cut by ten million dollars in the 2026/27 budget, from two hundred and eighteen million dollars to two hundred and eight million dollars, and mayors criticised that.
+- `2026-11-26:39`
+  - in:  Budget 2026 proposes $575 million over five years, starting in 2027-28, to renew the program and fund the transition.
+  - out: Budget two thousand and twenty-six proposes five hundred and seventy-five million dollars over five years, starting in 2027-28, to renew the program and fund the transition.
+- `2026-12-08:87`
+  - in:  Kathy Larson, a University of Saskatchewan researcher, put a fall 2025 scenario on the table: a loss of $203 per head when prices fell during the 45-day feeding period.
+  - out: Kathy Larson, a University of Saskatchewan researcher, put a fall two thousand and twenty-five scenario on the table: a loss of two hundred and three dollars per head when prices fell during the forty-five-day feeding period.
+- `2026-12-08:99`
+  - in:  A University of Saskatchewan price-impact study puts the highest premiums for "V45" calves, the ones kept 45 days with extra booster vaccinations and a weaning period, at US$2.47 to $7.91 per hundredweight.
+  - out: A University of Saskatchewan price-impact study puts the highest premiums for "V four five" calves, the ones kept forty-five days with extra booster vaccinations and a weaning period, at two US dollars and forty-seven cents to seven dollars and ninety-one cents per hundredweight.
+- `2026-12-09:39`
+  - in:  Seeed Studio sells kits starting at $39.90 for a monochrome 4.26-inch display, which it says can run up to two years with updates every 15 minutes.
+  - out: Seeed Studio sells kits starting at thirty-nine dollars and ninety cents for a monochrome 4.26-inch display, which it says can run up to two years with updates every fifteen minutes.
+- `2026-12-10:165`
+  - in:  Miskokomon argued a permanent capital pool could close a $349-billion infrastructure gap.
+  - out: Miskokomon argued a permanent capital pool could close a $349-billion infrastructure gap.
+- `2026-12-11:62`
+  - in:  The Tyee reports that Squamish has rejected a $142-million LNG deal, holding out against a company the Tyee describes as a goliath with lawyers all over it.
+  - out: The Tyee reports that Squamish has rejected a $142-million LNG deal, holding out against a company the Tyee describes as a goliath with lawyers all over it.
+- `2026-12-12:59`
+  - in:  Average asking rent in B.C. was $2,381 in November, down 0.5 per cent from a year earlier, according to the Rentals.ca and Urbanation report released in early December.
+  - out: Average asking rent in B.C. was two thousand three hundred and eighty-one dollars in November, down zero point five per cent from a year earlier, according to the Rentals.ca and Urbanation report released in early December.
+- `2026-12-15:119`
+  - in:  He pointed to $2.5 billion in support for the industry, and to the forest sector strategy, with $6.5 billion proposed in the 2026 budget.
+  - out: He pointed to two point five billion dollars in support for the industry, and to the forest sector strategy, with six point five billion dollars proposed in the two thousand and twenty-six budget.
+- `2026-12-15:39`
+  - in:  Mexico lost nearly $2.8 billion in live cattle exports between November 2024 and July 2026, according to the meat industry group Comecarne.
+  - out: Mexico lost nearly two point eight billion dollars in live cattle exports between November two thousand and twenty-four and July two thousand and twenty-six, according to the meat industry group Comecarne.
+- `2026-12-15:55`
+  - in:  The exploration permit fee per 500-hectare unit rises from $55.76 to $74.21, which squeezes junior explorers.
+  - out: The exploration permit fee per 500-hectare unit rises from fifty-five dollars and seventy-six cents to seventy-four dollars and twenty-one cents, which squeezes junior explorers.
+- `2026-12-16:25`
+  - in:  The Public Health Agency of Canada has reported losing another $2 million in pharmaceuticals from the national emergency stockpile.
+  - out: The Public Health Agency of Canada has reported losing another two million dollars in pharmaceuticals from the national emergency stockpile.
+- `2026-12-16:25`
+  - in:  It follows a $20 million write-off a year earlier, after another freezer malfunction.
+  - out: It follows a twenty million dollars write-off a year earlier, after another freezer malfunction.
+- `2026-12-16:29`
+  - in:  France24 reports that plumber Ragheb Abou Adan earns about $25 a week, borrowed $3,000 for repairs, and sleeps in a house without proper doors or finished walls.
+  - out: France two four reports that plumber Ragheb Abou Adan earns about twenty-five dollars a week, borrowed three thousand dollars for repairs, and sleeps in a house without proper doors or finished walls.
+- `2026-12-16:79`
+  - in:  Launch pricing starts at $5,299, and some outlets cite $4,999 for early backers.
+  - out: Launch pricing starts at five thousand two hundred and ninety-nine dollars, and some outlets cite four thousand nine hundred and ninety-nine dollars for early backers.
+- `2026-12-16:79`
+  - in:  The planned retail price is $9,299.
+  - out: The planned retail price is nine thousand two hundred and ninety-nine dollars.
+- `2026-12-16:79`
+  - in:  Add the nitrogen generator and the total is near $5,900.
+  - out: Add the nitrogen generator and the total is near five thousand nine hundred dollars.
+- `2026-12-16:79`
+  - in:  And backers have responded: the campaign has passed $10.7 million from 1,689 backers against a goal of about $100,000.
+  - out: And backers have responded: the campaign has passed ten point seven million dollars from one thousand six hundred and eighty-nine backers against a goal of about one hundred thousand dollars.
+- `2026-12-16:9`
+  - in:  Today we've got a $5,299 desktop metal printer on Kickstarter, a Yaskawa robot controller that won't restore without an emailed passcode, and a Vaio laptop revived with a home-built SSD.
+  - out: Today we've got a five thousand two hundred and ninety-nine dollars desktop metal printer on Kickstarter, a Yaskawa robot controller that won't restore without an emailed passcode, and a Vaio laptop revived with a home-built SSD.
+- `2026-12-17:143`
+  - in:  In Quesnel, Lhtako Gas was fined $800,000 over eight years for the leak.
+  - out: In Quesnel, Lhtako Gas was fined eight hundred thousand dollars over eight years for the leak.
+- `2026-12-17:22`
+  - in:  Lhtako Gas and Convenience Store Ltd., a First Nation-owned station, was ordered on December 10th to pay an $800,000 fine, spread over eight years.
+  - out: Lhtako Gas and Convenience Store Ltd., a First Nation-owned station, was ordered on December tenth to pay an eight hundred thousand dollars fine, spread over eight years.
+- `2026-12-17:22`
+  - in:  Spill response has cost almost $6 million so far, and Indigenous Services Canada is paying the vast majority of that.
+  - out: Spill response has cost almost six million dollars so far, and Indigenous Services Canada is paying the vast majority of that.
+- `2026-12-17:56`
+  - in:  Canada and Ontario are putting up to $2.2 million into six Indigenous-led agri-food projects in Northern Ontario, announced December 15th, according to Small Farm Canada.
+  - out: Canada and Ontario are putting up to two point two million dollars into six Indigenous-led agri-food projects in Northern Ontario, announced December fifteenth, according to Small Farm Canada.
+- `2026-12-17:56`
+  - in:  Matawa Health Co-operative Inc. will receive up to $175,000 for a food sovereignty and wellness initiative.
+  - out: Matawa Health Co-operative Inc. will receive up to one hundred and seventy-five thousand dollars for a food sovereignty and wellness initiative.
+- `2026-12-17:9`
+  - in:  Today we've got Ottawa's Bill C-39 passing the Senate without a single amendment, and a Quesnel gas station fined $800,000 over a leaking tank.
+  - out: Today we've got Ottawa's Bill C-39 passing the Senate without a single amendment, and a Quesnel gas station fined eight hundred thousand dollars over a leaking tank.
+- `2026-12-18:143`
+  - in:  Local reporting puts the whole package at about $10 million, and says it could double licensed supply from 4,070 megalitres to over 8,600.
+  - out: Local reporting puts the whole package at about ten million dollars, and says it could double licensed supply from four thousand and seventy megalitres to over eight thousand six hundred.
+- `2026-12-18:149`
+  - in:  The package also includes dredging the upland reservoir, with estimated annual operating costs of about $160,000.
+  - out: The package also includes dredging the upland reservoir, with estimated annual operating costs of about one hundred and sixty thousand dollars.
+- `2026-12-18:161`
+  - in:  The June 9th and 10th storms on the Prairies caused an estimated $923 million in insured losses, the highest for any Canadian weather event this year.
+  - out: The June ninth and tenth storms on the Prairies caused an estimated nine hundred and twenty-three million dollars in insured losses, the highest for any Canadian weather event this year.
+- `2026-12-18:39`
+  - in:  The project received $15 million from donors, and Panthera estimates around 1,000 jaguars live on the Brazilian side of the Pantanal.
+  - out: The project received fifteen million dollars from donors, and Panthera estimates around one thousand jaguars live on the Brazilian side of the Pantanal.
+- `2026-12-18:83`
+  - in:  As of December 8th, the Quesnel Cariboo Observer reported council backed $50,000 in economic development funding amid the curtailment, after the city's request to the province for transition services.
+  - out: As of December eighth, the Quesnel Cariboo Observer reported council backed fifty thousand dollars in economic development funding amid the curtailment, after the city's request to the province for transition services.
+- `2026-12-19:23`
+  - in:  The city's $2,500 community grant helped pay for performers and food, and the chair of the BC Cowboy Hall of Fame committee says that support was essential.
+  - out: The city's two thousand five hundred dollars community grant helped pay for performers and food, and the chair of the BC Cowboy Hall of Fame committee says that support was essential.
+- `2026-12-19:35`
+  - in:  The Prince George acute care project at UHNBC is a $1.579 billion build with an 11-storey tower and 211 new beds, approved under the previous NDP government.
+  - out: The Prince George acute care project at UHNBC is a one point five seven nine billion dollars build with an 11-storey tower and two hundred and eleven new beds, approved under the previous NDP government.
+- `2026-12-19:57`
+  - in:  The Quesnel Community Foundation says its $50,000 challenge drive reached $247,838.10, including the anonymous donor's matching funds.
+  - out: The Quesnel Community Foundation says its fifty thousand dollars challenge drive reached two hundred and forty-seven thousand eight hundred and thirty-eight dollars and ten cents, including the anonymous donor's matching funds.
+- `2026-12-19:57`
+  - in:  Its president, Sandra Lewis, puts the new money at about $200,000.
+  - out: Its president, Sandra Lewis, puts the new money at about two hundred thousand dollars.
+- `2026-12-19:57`
+  - in:  The endowment now stands at $7,180,000, up from $100,000 when the foundation started in 2000.
+  - out: The endowment now stands at seven million one hundred and eighty thousand dollars, up from one hundred thousand dollars when the foundation started in two thousand.
+- `2026-12-19:57`
+  - in:  Income from the endowment goes out as local grants, and reached $240,000 last year.
+  - out: Income from the endowment goes out as local grants, and reached two hundred and forty thousand dollars last year.
+
+## negative (7)
+- `2026-03-15:6`
+  - in:  Out at Horsefly Lake it's -6 degrees with overcast skies.
+  - out: Out at Horsefly Lake it's -6 degrees with overcast skies.
+- `2026-03-15:6`
+  - in:  Forecast high of 2, low of -6 with moderate snowfall expected — about 4 millimeters of precipitation.
+  - out: Forecast high of two, low of -6 with moderate snowfall expected — about four millimeters of precipitation.
+- `2026-04-23:6`
+  - in:  Quick weather check before we dive in: it's a grey morning across the Cariboo — out at Horsefly Lake we're sitting at 2 degrees with overcast skies, high of 10 expected. 100 Mile House is at -2, Williams Lake at 3, and Quesnel right at zero — all overcast.
+  - out: Quick weather check before we dive in: it's a grey morning across the Cariboo — out at Horsefly Lake we're sitting at two degrees with overcast skies, high of ten expected. one hundred Mile House is at -2, Williams Lake at three, and Quesnel right at zero — all overcast.
+- `2026-10-18:11`
+  - in:  Across the Cariboo, 100 Mile House and Williams Lake are both around 0, Quesnel is around 1, and Alexis Creek is around -1, all under partly cloudy skies.
+  - out: Across the Cariboo, one hundred Mile House and Williams Lake are both around zero, Quesnel is around one, and Alexis Creek is around -1, all under partly cloudy skies.
+- `2026-10-21:15`
+  - in:  Horsefly Lake this morning is mainly clear and around 1 degree, with a high of 16 and overcast through the day. 100 Mile House is around 0, Williams Lake around -1 and mainly clear, Quesnel around 1 under overcast, and Alexis Creek around -1, also overcast.
+  - out: Horsefly Lake this morning is mainly clear and around one degree, with a high of sixteen and overcast through the day. one hundred Mile House is around zero, Williams Lake around -1 and mainly clear, Quesnel around one under overcast, and Alexis Creek around -1, also overcast.
+- `2026-12-09:17`
+  - in:  Out at Horsefly Lake this morning, moderate snow and around 0, with a high of 4 and a low of -2 today.
+  - out: Out at Horsefly Lake this morning, moderate snow and around zero, with a high of four and a low of -2 today.
+- `2026-12-09:17`
+  - in:  Across the Cariboo, 100 Mile House is around 0 under overcast skies, Williams Lake around 1, Quesnel around 2 in light drizzle, and Anahim Lake around -4 with slight snow.
+  - out: Across the Cariboo, one hundred Mile House is around zero under overcast skies, Williams Lake around one, Quesnel around two in light drizzle, and Anahim Lake around -4 with slight snow.
+
+## ordinal (40)
+- `2026-10-11:68`
+  - in:  Roman launched August 30th at 7:26 a.m.
+  - out: Roman launched August thirtieth at seven twenty-six a m
+- `2026-10-15:28`
+  - in:  The Quesnel Community Foundation's annual gala is set for Saturday, October 24th, at 5:30 p.m. at the seniors centre.
+  - out: The Quesnel Community Foundation's annual gala is set for Saturday, October twenty-fourth, at five thirty p m at the seniors centre.
+- `2026-10-31:41`
+  - in:  Jennifer Thoss will be mayor of Lytton after a random draw broke a 45-45 tie with incumbent Denise O'Connor in the October 17th election.
+  - out: Jennifer Thoss will be mayor of Lytton after a random draw broke a 45-45 tie with incumbent Denise O'Connor in the October seventeenth election.
+- `2026-11-10:31`
+  - in:  The first big one is the 100 Mile House Christmas Craft Fair on Saturday, November 14th, from 9:30 in the morning to 4 in the afternoon at the 100 Mile House Community Hall.
+  - out: The first big one is the one hundred Mile House Christmas Craft Fair on Saturday, November fourteenth, from nine thirty in the morning to four in the afternoon at the one hundred Mile House Community Hall.
+- `2026-11-11:125`
+  - in:  The EU's ecodesign rules for smartphones and tablets, Regulation 2023/1670, took effect June 20th, 2025.
+  - out: The EU's ecodesign rules for smartphones and tablets, Regulation 2023/1670, took effect June twentieth, two thousand and twenty-five.
+- `2026-11-17:53`
+  - in:  The USDA cut its 2026/27 U.S. corn yield estimate to 179.6 bushels an acre in its November 10th report, taking about 141 million bushels out of the projected crop.
+  - out: The USDA cut its 2026/27 U.S. corn yield estimate to one hundred and seventy-nine point six bushels an acre in its November tenth report, taking about one hundred and forty-one million bushels out of the projected crop.
+- `2026-11-21:30`
+  - in:  The South Cariboo Chamber of Commerce is running it on Friday, November 27th, starting at 5:30 p.m. on Birch Avenue.
+  - out: The South Cariboo Chamber of Commerce is running it on Friday, November twenty-seventh, starting at five thirty p m on Birch Avenue.
+- `2026-11-25:31`
+  - in:  In 70 Mile House, the community hall hosts a Christmas craft fair on Saturday, November 28th, from 10 to 2, with a 50/50 draw at 1 p.m.
+  - out: In seventy Mile House, the community hall hosts a Christmas craft fair on Saturday, November twenty-eighth, from ten to two, with a 50/50 draw at one p m
+- `2026-12-02:35`
+  - in:  The Ministry of Transportation and Infrastructure is closing the Houseman Road Bridge for eight hours a day for ten days, from 8 a.m. to 4:30 p.m., starting December 1st and running through December 10th.
+  - out: The Ministry of Transportation and Infrastructure is closing the Houseman Road Bridge for eight hours a day for ten days, from eight a m to four thirty p m, starting December first and running through December tenth.
+- `2026-12-15:55`
+  - in:  Mining.com reports Argentina raised annual mining concession fees by 33.1 per cent for 2027, effective December 10th.
+  - out: Mining.com reports Argentina raised annual mining concession fees by thirty-three point one per cent for two thousand and twenty-seven, effective December tenth.
+- `2026-12-17:13`
+  - in:  It's Thursday, December 17th, 2026.
+  - out: It's Thursday, December seventeenth, two thousand and twenty-six.
+- `2026-12-17:22`
+  - in:  Lhtako Gas and Convenience Store Ltd., a First Nation-owned station, was ordered on December 10th to pay an $800,000 fine, spread over eight years.
+  - out: Lhtako Gas and Convenience Store Ltd., a First Nation-owned station, was ordered on December tenth to pay an eight hundred thousand dollars fine, spread over eight years.
+- `2026-12-17:56`
+  - in:  Canada and Ontario are putting up to $2.2 million into six Indigenous-led agri-food projects in Northern Ontario, announced December 15th, according to Small Farm Canada.
+  - out: Canada and Ontario are putting up to two point two million dollars into six Indigenous-led agri-food projects in Northern Ontario, announced December fifteenth, according to Small Farm Canada.
+- `2026-12-18:13`
+  - in:  It's Friday, December 18th, 2026.
+  - out: It's Friday, December eighteenth, two thousand and twenty-six.
+- `2026-12-18:161`
+  - in:  The June 9th and 10th storms on the Prairies caused an estimated $923 million in insured losses, the highest for any Canadian weather event this year.
+  - out: The June ninth and tenth storms on the Prairies caused an estimated nine hundred and twenty-three million dollars in insured losses, the highest for any Canadian weather event this year.
+- `2026-12-18:23`
+  - in:  In Quesnel, around thirty people gathered at Spirit Square on December 10th to protest the removal of SOGI 123, according to the Quesnel Cariboo Observer.
+  - out: In Quesnel, around thirty people gathered at Spirit Square on December tenth to protest the removal of SOGI one hundred and twenty-three, according to the Quesnel Cariboo Observer.
+- `2026-12-18:23`
+  - in:  Parents get two weeks' notice before those lessons, starting January 1st, 2027.
+  - out: Parents get two weeks' notice before those lessons, starting January first, two thousand and twenty-seven.
+- `2026-12-18:25`
+  - in:  January 1st is the date that lands on school calendars.
+  - out: January first is the date that lands on school calendars.
+- `2026-12-18:33`
+  - in:  On December 15th, twenty years ago, a windstorm hit Vancouver's South Coast and levelled 41 hectares of Stanley Park forest, the city says.
+  - out: On December fifteenth, twenty years ago, a windstorm hit Vancouver's South Coast and levelled forty-one hectares of Stanley Park forest, the city says.
+- `2026-12-18:35`
+  - in:  The Navajo Nation Council approved the measure 18 to 0 on August 24th, and President Buu Nygren signed the resolution on September 13th.
+  - out: The Navajo Nation Council approved the measure eighteen to zero on August twenty-fourth, and President Buu Nygren signed the resolution on September thirteenth.
+- `2026-12-18:51`
+  - in:  Peru's ENFEN kept its coastal El Niño alert on December 14th, warning the event could reach unprecedented intensity through March 2027.
+  - out: Peru's ENFEN kept its coastal El Niño alert on December fourteenth, warning the event could reach unprecedented intensity through March two thousand and twenty-seven.
+- `2026-12-18:51`
+  - in:  The next official bulletin is set for December 30th.
+  - out: The next official bulletin is set for December thirtieth.
+- `2026-12-18:59`
+  - in:  The 30-year Ganges water-sharing treaty between India and Bangladesh expired on December 12th.
+  - out: The thirty-year Ganges water-sharing treaty between India and Bangladesh expired on December twelfth.
+- `2026-12-18:83`
+  - in:  As of December 8th, the Quesnel Cariboo Observer reported council backed $50,000 in economic development funding amid the curtailment, after the city's request to the province for transition services.
+  - out: As of December eighth, the Quesnel Cariboo Observer reported council backed fifty thousand dollars in economic development funding amid the curtailment, after the city's request to the province for transition services.
+- `2026-12-19:101`
+  - in:  Randal Ostafichuk resigned on December 15th to run for mayor in the 2027 by-election.
+  - out: Randal Ostafichuk resigned on December fifteenth to run for mayor in the two thousand and twenty-seven by-election.
+- `2026-12-19:105`
+  - in:  Nominations run January 5th to January 15th, 2027, and the by-election is February 20th.
+  - out: Nominations run January fifth to January fifteenth, two thousand and twenty-seven, and the by-election is February twentieth.
+- `2026-12-19:121`
+  - in:  The Cariboo Regional District's December 18th release says the Telqua pressure work starts in February or March 2027, with an end goal of at least 50 PSI, raised in steps.
+  - out: The Cariboo Regional District's December eighteenth release says the Telqua pressure work starts in February or March two thousand and twenty-seven, with an end goal of at least fifty PSI, raised in steps.
+- `2026-12-19:13`
+  - in:  It's Saturday, December 19th, 2026.
+  - out: It's Saturday, December nineteenth, two thousand and twenty-six.
+- `2026-12-19:133`
+  - in:  The Williams Lake Tribune reported the request on December 16th.
+  - out: The Williams Lake Tribune reported the request on December sixteenth.
+- `2026-12-19:141`
+  - in:  Mayor Oakes is hoping Victoria will take down some of the bottlenecks developers run into in municipalities, My Cariboo Now reported on December 18th.
+  - out: Mayor Oakes is hoping Victoria will take down some of the bottlenecks developers run into in municipalities, My Cariboo Now reported on December eighteenth.
+- `2026-12-19:23`
+  - in:  The November 27th and 28th event still ran a Friday preview and a Saturday daytime market at the Museum of the Cariboo Chilcotin.
+  - out: The November twenty-seventh and twenty-eighth event still ran a Friday preview and a Saturday daytime market at the Museum of the Cariboo Chilcotin.
+- `2026-12-19:27`
+  - in:  Williams Lake's Medieval Market sold 4,115 tickets over November 21st and 22nd at Lake City Secondary School, up from about 3,700 last year.
+  - out: Williams Lake's Medieval Market sold four thousand one hundred and fifteen tickets over November twenty-first and twenty-second at Lake City Secondary School, up from about three thousand seven hundred last year.
+- `2026-12-19:39`
+  - in:  The board met in an extraordinary session on December 17th and voted unanimously to accept President and Vice Chancellor Airini's recommendation.
+  - out: The board met in an extraordinary session on December seventeenth and voted unanimously to accept President and Vice Chancellor Airini's recommendation.
+- `2026-12-19:39`
+  - in:  The item had been expected at a December 4th public meeting, but it wasn't on the agenda.
+  - out: The item had been expected at a December fourth public meeting, but it wasn't on the agenda.
+- `2026-12-19:41`
+  - in:  The Williams Lake Field Naturalists are running their 59th Christmas Bird Count on Sunday, December 20th.
+  - out: The Williams Lake Field Naturalists are running their fifty-ninth Christmas Bird Count on Sunday, December twentieth.
+- `2026-12-19:43`
+  - in:  About 60 people rallied in Williams Lake on December 10th against the province's removal of SOGI 123 resources from schools, according to the Tribune.
+  - out: About sixty people rallied in Williams Lake on December tenth against the province's removal of SOGI one hundred and twenty-three resources from schools, according to the Tribune.
+- `2026-12-19:53`
+  - in:  Quesnel councillors discussed their annual pay increase at the December 15th meeting.
+  - out: Quesnel councillors discussed their annual pay increase at the December fifteenth meeting.
+- `2026-12-19:59`
+  - in:  Beth Holden, the Cariboo Regional District's regional economic community development officer, was among those who presented it to Williams Lake council on December 8th.
+  - out: Beth Holden, the Cariboo Regional District's regional economic community development officer, was among those who presented it to Williams Lake council on December eighth.
+- `2026-12-19:67`
+  - in:  More garbage turned up on December 9th, so the area will join the city's regular cleanup rounds.
+  - out: More garbage turned up on December ninth, so the area will join the city's regular cleanup rounds.
+- `2026-12-19:85`
+  - in:  As of November 16th, My Cariboo Now reported the city had formally asked the province for community transition services.
+  - out: As of November sixteenth, My Cariboo Now reported the city had formally asked the province for community transition services.
+
+## percent (30)
+- `2026-11-01:132`
+  - in:  USA Today reported federal scientists putting better than 90 per cent on a very strong event for fall and winter 2026-27.
+  - out: USA Today reported federal scientists putting better than ninety per cent on a very strong event for fall and winter 2026-27.
+- `2026-11-07:31`
+  - in:  The budget projects a federal deficit of $62.3 billion, or 1.8 per cent of GDP, for 2026-27, narrowing to $52.9 billion by 2030-31.
+  - out: The budget projects a federal deficit of sixty-two point three billion dollars, or one point eight per cent of GDP, for 2026-27, narrowing to fifty-two point nine billion dollars by 2030-31.
+- `2026-11-07:31`
+  - in:  Federal spending is projected above $602 billion in 2026-27, up 6.5 per cent on 2025-26.
+  - out: Federal spending is projected above six hundred and two billion dollars in 2026-27, up six point five per cent on 2025-26.
+- `2026-12-12:59`
+  - in:  Average asking rent in B.C. was $2,381 in November, down 0.5 per cent from a year earlier, according to the Rentals.ca and Urbanation report released in early December.
+  - out: Average asking rent in B.C. was two thousand three hundred and eighty-one dollars in November, down zero point five per cent from a year earlier, according to the Rentals.ca and Urbanation report released in early December.
+- `2026-12-13:125`
+  - in:  In the Elk River, 59 percent of selenium measurements exceeded the B.C. water quality guideline.
+  - out: In the Elk River, fifty-nine percent of selenium measurements exceeded the B.C. water quality guideline.
+- `2026-12-13:125`
+  - in:  In the Koocanusa-to-Libby stretch of the Kootenai, 42 percent of readings exceeded applicable provisions.
+  - out: In the Koocanusa-to-Libby stretch of the Kootenai, forty-two percent of readings exceeded applicable provisions.
+- `2026-12-13:127`
+  - in:  It also says treated water sees 95 to 99 percent selenium removal.
+  - out: It also says treated water sees ninety-five to ninety-nine percent selenium removal.
+- `2026-12-13:137`
+  - in:  And the board estimates treatment plants capture roughly 30 percent of the polluted runoff.
+  - out: And the board estimates treatment plants capture roughly thirty percent of the polluted runoff.
+- `2026-12-13:139`
+  - in:  Montana Free Press reports 88 percent of selenium readings at four Lake Koocanusa sites, from 2019 to 2024, exceeded Montana's 0.8 microgram per litre standard.
+  - out: Montana Free Press reports eighty-eight percent of selenium readings at four Lake Koocanusa sites, from two thousand and nineteen to two thousand and twenty-four, exceeded Montana's zero point eight microgram per litre standard.
+- `2026-12-13:77`
+  - in:  El País reports that people who drank beer in the previous 12 hours drew about 45 percent more mosquito landing attempts, and bed-sharers drew about 46 percent more.
+  - out: El País reports that people who drank beer in the previous twelve hours drew about forty-five percent more mosquito landing attempts, and bed-sharers drew about forty-six percent more.
+- `2026-12-13:99`
+  - in:  He cites an estimate that about 20 percent of people contribute 80 percent of parasite transmission.
+  - out: He cites an estimate that about twenty percent of people contribute eighty percent of parasite transmission.
+- `2026-12-14:52`
+  - in:  It cites a Pew study finding that Google users who saw an AI summary clicked through on 8 percent of visits, against 15 percent of visits without one.
+  - out: It cites a Pew study finding that Google users who saw an AI summary clicked through on eight percent of visits, against fifteen percent of visits without one.
+- `2026-12-14:89`
+  - in:  That Pew figure from the Nieman Lab piece, 8 percent clickthrough with an AI summary against 15 without, means the summary is the answer and the site gets what's left over.
+  - out: That Pew figure from the Nieman Lab piece, eight percent clickthrough with an AI summary against fifteen without, means the summary is the answer and the site gets what's left over.
+- `2026-12-15:35`
+  - in:  After that, the rate moves with prices, from 5 to 40 per cent.
+  - out: After that, the rate moves with prices, from five to forty per cent.
+- `2026-12-15:35`
+  - in:  Their sharpest complaint is a bridging period, where companies drilling new wells in the next five years can recover 150 per cent of their upfront capital before paying higher rates.
+  - out: Their sharpest complaint is a bridging period, where companies drilling new wells in the next five years can recover one hundred and fifty per cent of their upfront capital before paying higher rates.
+- `2026-12-15:43`
+  - in:  Dagens Lantbruk's figures, compiled from the Swedish Board of Agriculture, show Sweden had nearly 8.04 million chickens in 2024, up 58.8 per cent from 2005.
+  - out: Dagens Lantbruk's figures, compiled from the Swedish Board of Agriculture, show Sweden had nearly eight point zero four million chickens in two thousand and twenty-four, up fifty-eight point eight per cent from two thousand and five.
+- `2026-12-15:43`
+  - in:  Cattle fell 12.1 per cent and pigs fell 26.1 per cent.
+  - out: Cattle fell twelve point one per cent and pigs fell twenty-six point one per cent.
+- `2026-12-15:45`
+  - in:  Between September 2025 and September 2026, fertilizer and soil-improvement prices rose 14.6 per cent, and energy and fuel rose 27.8 per cent, according to Dagens Lantbruk.
+  - out: Between September two thousand and twenty-five and September two thousand and twenty-six, fertilizer and soil-improvement prices rose fourteen point six per cent, and energy and fuel rose twenty-seven point eight per cent, according to Dagens Lantbruk.
+- `2026-12-15:55`
+  - in:  Mining.com reports Argentina raised annual mining concession fees by 33.1 per cent for 2027, effective December 10th.
+  - out: Mining.com reports Argentina raised annual mining concession fees by thirty-three point one per cent for two thousand and twenty-seven, effective December tenth.
+- `2026-12-16:29`
+  - in:  In nearby Jobar, more than 90 percent of the district is destroyed.
+  - out: In nearby Jobar, more than ninety percent of the district is destroyed.
+- `2026-12-16:29`
+  - in:  Residents are disputing a redevelopment proposal that would leave them with 35 percent ownership.
+  - out: Residents are disputing a redevelopment proposal that would leave them with thirty-five percent ownership.
+- `2026-12-18:39`
+  - in:  Landowners are to be compensated before the protected area is set up, and about 90 per cent of the land is privately owned, so the designation allows ecotourism, research, and low-impact cattle ranching.
+  - out: Landowners are to be compensated before the protected area is set up, and about ninety per cent of the land is privately owned, so the designation allows ecotourism, research, and low-impact cattle ranching.
+- `2026-12-18:55`
+  - in:  A forecast from the Climate Risk Lab at the University of Cape Town and the Barcelona Supercomputing Center puts 77 per cent of reefs in the Coral Triangle, the Great Barrier Reef, and the Indian Ocean at severe bleaching risk between December 2026 and May 2027.
+  - out: A forecast from the Climate Risk Lab at the University of Cape Town and the Barcelona Supercomputing Center puts seventy-seven per cent of reefs in the Coral Triangle, the Great Barrier Reef, and the Indian Ocean at severe bleaching risk between December two thousand and twenty-six and May two thousand and twenty-seven.
+- `2026-12-18:55`
+  - in:  Carbon Brief reports that 92 per cent face at least moderate risk.
+  - out: Carbon Brief reports that ninety-two per cent face at least moderate risk.
+- `2026-12-18:61`
+  - in:  B.C.'s Office of the Seniors Advocate found 73 per cent of long-term care homes missed the national target of 15 per cent or less for antipsychotic use among residents without a psychosis diagnosis.
+  - out: B.C.'s Office of the Seniors Advocate found seventy-three per cent of long-term care homes missed the national target of fifteen per cent or less for antipsychotic use among residents without a psychosis diagnosis.
+- `2026-12-18:61`
+  - in:  In 2025/26, 26 per cent of those residents were taking the drugs, according to the Advocate's 2026 summary report, which Global News covered.
+  - out: In 2025/26, twenty-six per cent of those residents were taking the drugs, according to the Advocate's two thousand and twenty-six summary report, which Global News covered.
+- `2026-12-19:27`
+  - in:  The 91 vendors were about 80 per cent from the Cariboo, and 23 of them were new this year.
+  - out: The ninety-one vendors were about eighty per cent from the Cariboo, and twenty-three of them were new this year.
+- `2026-12-19:31`
+  - in:  The Tribune's headline puts the share of long-term care residents improperly using antipsychotics at 26 per cent.
+  - out: The Tribune's headline puts the share of long-term care residents improperly using antipsychotics at twenty-six per cent.
+- `2026-12-19:53`
+  - in:  Policy ties it to September's B.C. consumer price index, which is 3 per cent this year, but council can depart from the policy.
+  - out: Policy ties it to September's B.C. consumer price index, which is three per cent this year, but council can depart from the policy.
+- `2026-12-19:73`
+  - in:  It's a 100 per cent volunteer hospice.
+  - out: It's a one hundred per cent volunteer hospice.
+
+## range (25)
+- `2026-05-09:68`
+  - in:  Reach them at 250-398-8220, or visit cariboo.cmha.bc.ca.
+  - out: Reach them at two five zero, three nine eight, eight two two zero, or visit cariboo.cmha.bc.ca.
+- `2026-06-27:106`
+  - in:  A written ask that says "the municipality should initiate a needs assessment and identify a site within the 2026-27 budget cycle" is an agenda item.
+  - out: A written ask that says "the municipality should initiate a needs assessment and identify a site within the 2026-27 budget cycle" is an agenda item.
+- `2026-09-26:28`
+  - in:  From the forest to the rink — the Williams Lake Stampeders are out for the 2026-27 CIHL season.
+  - out: From the forest to the rink — the Williams Lake Stampeders are out for the 2026-27 CIHL season.
+- `2026-10-30:64`
+  - in:  The 2026-27 El Niño has strengthened across the tropical Pacific and is forecast to rank among the strongest on record, peaking over the northern autumn and winter.
+  - out: The 2026-27 El Niño has strengthened across the tropical Pacific and is forecast to rank among the strongest on record, peaking over the northern autumn and winter.
+- `2026-10-31:167`
+  - in:  Its 45-45 mayoral tie was settled by a random draw after a judicial recount.
+  - out: Its 45-45 mayoral tie was settled by a random draw after a judicial recount.
+- `2026-10-31:41`
+  - in:  Jennifer Thoss will be mayor of Lytton after a random draw broke a 45-45 tie with incumbent Denise O'Connor in the October 17th election.
+  - out: Jennifer Thoss will be mayor of Lytton after a random draw broke a 45-45 tie with incumbent Denise O'Connor in the October seventeenth election.
+- `2026-11-01:132`
+  - in:  USA Today reported federal scientists putting better than 90 per cent on a very strong event for fall and winter 2026-27.
+  - out: USA Today reported federal scientists putting better than ninety per cent on a very strong event for fall and winter 2026-27.
+- `2026-11-07:31`
+  - in:  The budget projects a federal deficit of $62.3 billion, or 1.8 per cent of GDP, for 2026-27, narrowing to $52.9 billion by 2030-31.
+  - out: The budget projects a federal deficit of sixty-two point three billion dollars, or one point eight per cent of GDP, for 2026-27, narrowing to fifty-two point nine billion dollars by 2030-31.
+- `2026-11-07:31`
+  - in:  Federal spending is projected above $602 billion in 2026-27, up 6.5 per cent on 2025-26.
+  - out: Federal spending is projected above six hundred and two billion dollars in 2026-27, up six point five per cent on 2025-26.
+- `2026-11-08:25`
+  - in:  The BC Council of Forest Industries says the money runs over six years, beginning in 2027/2028, for operations, facility upgrades and new forest products.
+  - out: The BC Council of Forest Industries says the money runs over six years, beginning in 2027/2028, for operations, facility upgrades and new forest products.
+- `2026-11-10:65`
+  - in:  The $6.5 billion we noted yesterday doesn't start flowing until 2027-28.
+  - out: The six point five billion dollars we noted yesterday doesn't start flowing until 2027-28.
+- `2026-11-10:99`
+  - in:  The forestry money starts in 2027-28 and runs over six years.
+  - out: The forestry money starts in 2027-28 and runs over six years.
+- `2026-11-11:125`
+  - in:  The EU's ecodesign rules for smartphones and tablets, Regulation 2023/1670, took effect June 20th, 2025.
+  - out: The EU's ecodesign rules for smartphones and tablets, Regulation 2023/1670, took effect June twentieth, two thousand and twenty-five.
+- `2026-11-17:53`
+  - in:  The USDA cut its 2026/27 U.S. corn yield estimate to 179.6 bushels an acre in its November 10th report, taking about 141 million bushels out of the projected crop.
+  - out: The USDA cut its 2026/27 U.S. corn yield estimate to one hundred and seventy-nine point six bushels an acre in its November tenth report, taking about one hundred and forty-one million bushels out of the projected crop.
+- `2026-11-20:67`
+  - in:  NASA scientists warn the rapidly intensifying 2026 El Niño could grow larger than the 1997-98 event.
+  - out: NASA scientists warn the rapidly intensifying two thousand and twenty-six El Niño could grow larger than the 1997-98 event.
+- `2026-11-20:67`
+  - in:  The 1997-98 event brought destructive fires in Indonesia and the Amazon, and crop failures in southern Africa.
+  - out: The 1997-98 event brought destructive fires in Indonesia and the Amazon, and crop failures in southern Africa.
+- `2026-11-21:100`
+  - in:  Municipal transfers were cut by $10 million in the 2026/27 budget, from $218 million to $208 million, and mayors criticised that.
+  - out: Municipal transfers were cut by ten million dollars in the 2026/27 budget, from two hundred and eighteen million dollars to two hundred and eight million dollars, and mayors criticised that.
+- `2026-11-25:31`
+  - in:  In 70 Mile House, the community hall hosts a Christmas craft fair on Saturday, November 28th, from 10 to 2, with a 50/50 draw at 1 p.m.
+  - out: In seventy Mile House, the community hall hosts a Christmas craft fair on Saturday, November twenty-eighth, from ten to two, with a 50/50 draw at one p m
+- `2026-11-26:39`
+  - in:  Budget 2026 proposes $575 million over five years, starting in 2027-28, to renew the program and fund the transition.
+  - out: Budget two thousand and twenty-six proposes five hundred and seventy-five million dollars over five years, starting in 2027-28, to renew the program and fund the transition.
+- `2026-12-01:57`
+  - in:  Cereals Canada expects exports above 28.8 million tonnes to 80 markets in 2026-27.
+  - out: Cereals Canada expects exports above twenty-eight point eight million tonnes to eighty markets in 2026-27.
+- `2026-12-06:118`
+  - in:  The study in Environmental Research Letters says human-caused warming made the forecast 2026-27 El Niño about 6.5 times more likely than in a preindustrial climate, and about 0.61 degrees stronger.
+  - out: The study in Environmental Research Letters says human-caused warming made the forecast 2026-27 El Niño about six point five times more likely than in a preindustrial climate, and about zero point six one degrees stronger.
+- `2026-12-12:47`
+  - in:  The premiers are asking Ottawa to return to 50-50 health care cost sharing.
+  - out: The premiers are asking Ottawa to return to 50-50 health care cost sharing.
+- `2026-12-18:121`
+  - in:  Santarém's emergency decree, number 824/2026, covers protected areas including Alter do Chão and Saubal.
+  - out: Santarém's emergency decree, number 824/2026, covers protected areas including Alter do Chão and Saubal.
+- `2026-12-18:61`
+  - in:  In 2025/26, 26 per cent of those residents were taking the drugs, according to the Advocate's 2026 summary report, which Global News covered.
+  - out: In 2025/26, twenty-six per cent of those residents were taking the drugs, according to the Advocate's two thousand and twenty-six summary report, which Global News covered.
+- `2026-12-19:31`
+  - in:  Assisted living units fell by 19 in 2025/26, while long-term care beds rose by 82.
+  - out: Assisted living units fell by nineteen in 2025/26, while long-term care beds rose by eighty-two.
+
+## time (15)
+- `2026-10-11:68`
+  - in:  Roman launched August 30th at 7:26 a.m.
+  - out: Roman launched August thirtieth at seven twenty-six a m
+- `2026-10-15:28`
+  - in:  The Quesnel Community Foundation's annual gala is set for Saturday, October 24th, at 5:30 p.m. at the seniors centre.
+  - out: The Quesnel Community Foundation's annual gala is set for Saturday, October twenty-fourth, at five thirty p m at the seniors centre.
+- `2026-11-03:22`
+  - in:  The Canadian Mental Health Association's South Cariboo Branch runs a free soup program every Friday from 10:30 to 11:30 in the morning, and it has run since mid-September.
+  - out: The Canadian Mental Health Association's South Cariboo Branch runs a free soup program every Friday from ten thirty to eleven thirty in the morning, and it has run since mid-September.
+- `2026-11-06:111`
+  - in:  Three 20-year-olds had a planning tool and still summited at 7:30 pm with too little food.
+  - out: Three twenty-year-olds had a planning tool and still summited at seven thirty p m with too little food.
+- `2026-11-06:25`
+  - in:  Quesnel firefighters were called to a property on Redstone Road, on Plywood Hill, at 10:15 p.m.
+  - out: Quesnel firefighters were called to a property on Redstone Road, on Plywood Hill, at ten fifteen p m
+- `2026-11-06:43`
+  - in:  They reached the summit at 7:30 pm and had to come down in the dark, and by morning they were lost on a rough section of the mountain, with one hiker's knee banged up.
+  - out: They reached the summit at seven thirty p m and had to come down in the dark, and by morning they were lost on a rough section of the mountain, with one hiker's knee banged up.
+- `2026-11-09:107`
+  - in:  The parade goes down Birch Avenue at 10:30 a.m., and marchers assemble in the 100 Mile Elementary School parking lot at 10:15.
+  - out: The parade goes down Birch Avenue at ten thirty a m, and marchers assemble in the one hundred Mile Elementary School parking lot at ten fifteen.
+- `2026-11-09:213`
+  - in:  The route, the traffic arrangements, the volunteer hours that put a service on Birch Avenue at 10:30.
+  - out: The route, the traffic arrangements, the volunteer hours that put a service on Birch Avenue at ten thirty.
+- `2026-11-09:227`
+  - in:  And if you're marching, the line forms in the elementary school parking lot at 10:15.
+  - out: And if you're marching, the line forms in the elementary school parking lot at ten fifteen.
+- `2026-11-10:31`
+  - in:  The first big one is the 100 Mile House Christmas Craft Fair on Saturday, November 14th, from 9:30 in the morning to 4 in the afternoon at the 100 Mile House Community Hall.
+  - out: The first big one is the one hundred Mile House Christmas Craft Fair on Saturday, November fourteenth, from nine thirty in the morning to four in the afternoon at the one hundred Mile House Community Hall.
+- `2026-11-13:35`
+  - in:  A parade and muster started around 10:45 in the morning, and the community gathered at the cenotaph beside the local Legion branch.
+  - out: A parade and muster started around ten forty-five in the morning, and the community gathered at the cenotaph beside the local Legion branch.
+- `2026-11-21:30`
+  - in:  The South Cariboo Chamber of Commerce is running it on Friday, November 27th, starting at 5:30 p.m. on Birch Avenue.
+  - out: The South Cariboo Chamber of Commerce is running it on Friday, November twenty-seventh, starting at five thirty p m on Birch Avenue.
+- `2026-11-21:30`
+  - in:  Claus fly into the 100 Mile House Airport between 3:30 and 4 p.m. and hand out goodie bags to anyone who comes to meet them.
+  - out: Claus fly into the one hundred Mile House Airport between three thirty and four p m and hand out goodie bags to anyone who comes to meet them.
+- `2026-11-28:53`
+  - in:  The Royal Canadian Legion branch hosted a parade and muster that began around 10:45 a.m., and people stood in silence as poppies and wreaths were laid.
+  - out: The Royal Canadian Legion branch hosted a parade and muster that began around ten forty-five a m, and people stood in silence as poppies and wreaths were laid.
+- `2026-12-02:35`
+  - in:  The Ministry of Transportation and Infrastructure is closing the Houseman Road Bridge for eight hours a day for ten days, from 8 a.m. to 4:30 p.m., starting December 1st and running through December 10th.
+  - out: The Ministry of Transportation and Infrastructure is closing the Houseman Road Bridge for eight hours a day for ten days, from eight a m to four thirty p m, starting December first and running through December tenth.
+
+## year (53)
+- `2026-06-27:106`
+  - in:  A written ask that says "the municipality should initiate a needs assessment and identify a site within the 2026-27 budget cycle" is an agenda item.
+  - out: A written ask that says "the municipality should initiate a needs assessment and identify a site within the 2026-27 budget cycle" is an agenda item.
+- `2026-09-26:28`
+  - in:  From the forest to the rink — the Williams Lake Stampeders are out for the 2026-27 CIHL season.
+  - out: From the forest to the rink — the Williams Lake Stampeders are out for the 2026-27 CIHL season.
+- `2026-10-30:64`
+  - in:  The 2026-27 El Niño has strengthened across the tropical Pacific and is forecast to rank among the strongest on record, peaking over the northern autumn and winter.
+  - out: The 2026-27 El Niño has strengthened across the tropical Pacific and is forecast to rank among the strongest on record, peaking over the northern autumn and winter.
+- `2026-11-01:132`
+  - in:  USA Today reported federal scientists putting better than 90 per cent on a very strong event for fall and winter 2026-27.
+  - out: USA Today reported federal scientists putting better than ninety per cent on a very strong event for fall and winter 2026-27.
+- `2026-11-07:31`
+  - in:  The budget projects a federal deficit of $62.3 billion, or 1.8 per cent of GDP, for 2026-27, narrowing to $52.9 billion by 2030-31.
+  - out: The budget projects a federal deficit of sixty-two point three billion dollars, or one point eight per cent of GDP, for 2026-27, narrowing to fifty-two point nine billion dollars by 2030-31.
+- `2026-11-07:31`
+  - in:  Federal spending is projected above $602 billion in 2026-27, up 6.5 per cent on 2025-26.
+  - out: Federal spending is projected above six hundred and two billion dollars in 2026-27, up six point five per cent on 2025-26.
+- `2026-11-08:144`
+  - in:  NASA said in 2023 that the mid-to-late 2030s is more likely, because of plutonium shortfalls for its power source.
+  - out: NASA said in two thousand and twenty-three that the mid-to-late two thousand and thirty s is more likely, because of plutonium shortfalls for its power source.
+- `2026-11-08:25`
+  - in:  The BC Council of Forest Industries says the money runs over six years, beginning in 2027/2028, for operations, facility upgrades and new forest products.
+  - out: The BC Council of Forest Industries says the money runs over six years, beginning in 2027/2028, for operations, facility upgrades and new forest products.
+- `2026-11-10:65`
+  - in:  The $6.5 billion we noted yesterday doesn't start flowing until 2027-28.
+  - out: The six point five billion dollars we noted yesterday doesn't start flowing until 2027-28.
+- `2026-11-10:99`
+  - in:  The forestry money starts in 2027-28 and runs over six years.
+  - out: The forestry money starts in 2027-28 and runs over six years.
+- `2026-11-11:125`
+  - in:  The EU's ecodesign rules for smartphones and tablets, Regulation 2023/1670, took effect June 20th, 2025.
+  - out: The EU's ecodesign rules for smartphones and tablets, Regulation 2023/1670, took effect June twentieth, two thousand and twenty-five.
+- `2026-11-17:53`
+  - in:  The USDA cut its 2026/27 U.S. corn yield estimate to 179.6 bushels an acre in its November 10th report, taking about 141 million bushels out of the projected crop.
+  - out: The USDA cut its 2026/27 U.S. corn yield estimate to one hundred and seventy-nine point six bushels an acre in its November tenth report, taking about one hundred and forty-one million bushels out of the projected crop.
+- `2026-11-20:67`
+  - in:  NASA scientists warn the rapidly intensifying 2026 El Niño could grow larger than the 1997-98 event.
+  - out: NASA scientists warn the rapidly intensifying two thousand and twenty-six El Niño could grow larger than the 1997-98 event.
+- `2026-11-20:67`
+  - in:  The 1997-98 event brought destructive fires in Indonesia and the Amazon, and crop failures in southern Africa.
+  - out: The 1997-98 event brought destructive fires in Indonesia and the Amazon, and crop failures in southern Africa.
+- `2026-11-21:100`
+  - in:  Municipal transfers were cut by $10 million in the 2026/27 budget, from $218 million to $208 million, and mayors criticised that.
+  - out: Municipal transfers were cut by ten million dollars in the 2026/27 budget, from two hundred and eighteen million dollars to two hundred and eight million dollars, and mayors criticised that.
+- `2026-11-21:56`
+  - in:  Kathy Shetler, who has been involved since the mid-1990s, says the city shipped 451 boxes in 2025, with about 50 more donated online.
+  - out: Kathy Shetler, who has been involved since the mid-1990s, says the city shipped four hundred and fifty-one boxes in two thousand and twenty-five, with about fifty more donated online.
+- `2026-11-26:39`
+  - in:  Budget 2026 proposes $575 million over five years, starting in 2027-28, to renew the program and fund the transition.
+  - out: Budget two thousand and twenty-six proposes five hundred and seventy-five million dollars over five years, starting in 2027-28, to renew the program and fund the transition.
+- `2026-12-01:57`
+  - in:  Cereals Canada expects exports above 28.8 million tonnes to 80 markets in 2026-27.
+  - out: Cereals Canada expects exports above twenty-eight point eight million tonnes to eighty markets in 2026-27.
+- `2026-12-06:118`
+  - in:  The study in Environmental Research Letters says human-caused warming made the forecast 2026-27 El Niño about 6.5 times more likely than in a preindustrial climate, and about 0.61 degrees stronger.
+  - out: The study in Environmental Research Letters says human-caused warming made the forecast 2026-27 El Niño about six point five times more likely than in a preindustrial climate, and about zero point six one degrees stronger.
+- `2026-12-08:87`
+  - in:  Kathy Larson, a University of Saskatchewan researcher, put a fall 2025 scenario on the table: a loss of $203 per head when prices fell during the 45-day feeding period.
+  - out: Kathy Larson, a University of Saskatchewan researcher, put a fall two thousand and twenty-five scenario on the table: a loss of two hundred and three dollars per head when prices fell during the forty-five-day feeding period.
+- `2026-12-09:55`
+  - in:  Joshua Coleman built a clock from four IV-6 vacuum fluorescent tubes and a chip whose design traces back to 1973.
+  - out: Joshua Coleman built a clock from four IV-6 vacuum fluorescent tubes and a chip whose design traces back to one thousand nine hundred and seventy-three.
+- `2026-12-12:23`
+  - in:  Both fell short of the records set in 2014, which are 12.4 for Quesnel and 9.4 for Williams Lake.
+  - out: Both fell short of the records set in two thousand and fourteen, which are twelve point four for Quesnel and nine point four for Williams Lake.
+- `2026-12-13:139`
+  - in:  Montana Free Press reports 88 percent of selenium readings at four Lake Koocanusa sites, from 2019 to 2024, exceeded Montana's 0.8 microgram per litre standard.
+  - out: Montana Free Press reports eighty-eight percent of selenium readings at four Lake Koocanusa sites, from two thousand and nineteen to two thousand and twenty-four, exceeded Montana's zero point eight microgram per litre standard.
+- `2026-12-15:119`
+  - in:  He pointed to $2.5 billion in support for the industry, and to the forest sector strategy, with $6.5 billion proposed in the 2026 budget.
+  - out: He pointed to two point five billion dollars in support for the industry, and to the forest sector strategy, with six point five billion dollars proposed in the two thousand and twenty-six budget.
+- `2026-12-15:39`
+  - in:  Mexico lost nearly $2.8 billion in live cattle exports between November 2024 and July 2026, according to the meat industry group Comecarne.
+  - out: Mexico lost nearly two point eight billion dollars in live cattle exports between November two thousand and twenty-four and July two thousand and twenty-six, according to the meat industry group Comecarne.
+- `2026-12-15:43`
+  - in:  Dagens Lantbruk's figures, compiled from the Swedish Board of Agriculture, show Sweden had nearly 8.04 million chickens in 2024, up 58.8 per cent from 2005.
+  - out: Dagens Lantbruk's figures, compiled from the Swedish Board of Agriculture, show Sweden had nearly eight point zero four million chickens in two thousand and twenty-four, up fifty-eight point eight per cent from two thousand and five.
+- `2026-12-15:45`
+  - in:  Between September 2025 and September 2026, fertilizer and soil-improvement prices rose 14.6 per cent, and energy and fuel rose 27.8 per cent, according to Dagens Lantbruk.
+  - out: Between September two thousand and twenty-five and September two thousand and twenty-six, fertilizer and soil-improvement prices rose fourteen point six per cent, and energy and fuel rose twenty-seven point eight per cent, according to Dagens Lantbruk.
+- `2026-12-15:55`
+  - in:  Mining.com reports Argentina raised annual mining concession fees by 33.1 per cent for 2027, effective December 10th.
+  - out: Mining.com reports Argentina raised annual mining concession fees by thirty-three point one per cent for two thousand and twenty-seven, effective December tenth.
+- `2026-12-17:13`
+  - in:  It's Thursday, December 17th, 2026.
+  - out: It's Thursday, December seventeenth, two thousand and twenty-six.
+- `2026-12-17:131`
+  - in:  Global Affairs Canada announced funding in November 2024 for Indigenous-led climate projects linking Canadian and Latin American communities, delivered with the BC Assembly of First Nations and Save the Children Canada.
+  - out: Global Affairs Canada announced funding in November two thousand and twenty-four for Indigenous-led climate projects linking Canadian and Latin American communities, delivered with the BC Assembly of First Nations and Save the Children Canada.
+- `2026-12-17:22`
+  - in:  Between January 2021 and June 2022, the company failed to take a leaking storage tank out of service without delay.
+  - out: Between January two thousand and twenty-one and June two thousand and twenty-two, the company failed to take a leaking storage tank out of service without delay.
+- `2026-12-17:32`
+  - in:  Attorney General Caroline Elliott has rescinded 20 directives from 2022 that limited how provincial lawyers argue civil cases involving First Nations.
+  - out: Attorney General Caroline Elliott has rescinded twenty directives from two thousand and twenty-two that limited how provincial lawyers argue civil cases involving First Nations.
+- `2026-12-17:79`
+  - in:  A promise made in 2022 can be withdrawn in one announcement.
+  - out: A promise made in two thousand and twenty-two can be withdrawn in one announcement.
+- `2026-12-18:121`
+  - in:  Santarém's emergency decree, number 824/2026, covers protected areas including Alter do Chão and Saubal.
+  - out: Santarém's emergency decree, number 824/2026, covers protected areas including Alter do Chão and Saubal.
+- `2026-12-18:129`
+  - in:  A 2025 critical review in Geoderma says the method struggles on irrigated fields smaller than its footprint, and where biomass varies.
+  - out: A two thousand and twenty-five critical review in Geoderma says the method struggles on irrigated fields smaller than its footprint, and where biomass varies.
+- `2026-12-18:13`
+  - in:  It's Friday, December 18th, 2026.
+  - out: It's Friday, December eighteenth, two thousand and twenty-six.
+- `2026-12-18:23`
+  - in:  Parents get two weeks' notice before those lessons, starting January 1st, 2027.
+  - out: Parents get two weeks' notice before those lessons, starting January first, two thousand and twenty-seven.
+- `2026-12-18:47`
+  - in:  Environment and Climate Change Canada has named its top 10 weather stories of 2026.
+  - out: Environment and Climate Change Canada has named its top ten weather stories of two thousand and twenty-six.
+- `2026-12-18:51`
+  - in:  Peru's ENFEN kept its coastal El Niño alert on December 14th, warning the event could reach unprecedented intensity through March 2027.
+  - out: Peru's ENFEN kept its coastal El Niño alert on December fourteenth, warning the event could reach unprecedented intensity through March two thousand and twenty-seven.
+- `2026-12-18:55`
+  - in:  A forecast from the Climate Risk Lab at the University of Cape Town and the Barcelona Supercomputing Center puts 77 per cent of reefs in the Coral Triangle, the Great Barrier Reef, and the Indian Ocean at severe bleaching risk between December 2026 and May 2027.
+  - out: A forecast from the Climate Risk Lab at the University of Cape Town and the Barcelona Supercomputing Center puts seventy-seven per cent of reefs in the Coral Triangle, the Great Barrier Reef, and the Indian Ocean at severe bleaching risk between December two thousand and twenty-six and May two thousand and twenty-seven.
+- `2026-12-18:61`
+  - in:  In 2025/26, 26 per cent of those residents were taking the drugs, according to the Advocate's 2026 summary report, which Global News covered.
+  - out: In 2025/26, twenty-six per cent of those residents were taking the drugs, according to the Advocate's two thousand and twenty-six summary report, which Global News covered.
+- `2026-12-19:101`
+  - in:  Randal Ostafichuk resigned on December 15th to run for mayor in the 2027 by-election.
+  - out: Randal Ostafichuk resigned on December fifteenth to run for mayor in the two thousand and twenty-seven by-election.
+- `2026-12-19:105`
+  - in:  Nominations run January 5th to January 15th, 2027, and the by-election is February 20th.
+  - out: Nominations run January fifth to January fifteenth, two thousand and twenty-seven, and the by-election is February twentieth.
+- `2026-12-19:121`
+  - in:  The Cariboo Regional District's December 18th release says the Telqua pressure work starts in February or March 2027, with an end goal of at least 50 PSI, raised in steps.
+  - out: The Cariboo Regional District's December eighteenth release says the Telqua pressure work starts in February or March two thousand and twenty-seven, with an end goal of at least fifty PSI, raised in steps.
+- `2026-12-19:13`
+  - in:  It's Saturday, December 19th, 2026.
+  - out: It's Saturday, December nineteenth, two thousand and twenty-six.
+- `2026-12-19:137`
+  - in:  He says the vacancy rate in Kelowna was below one per cent after the tax began in 2018.
+  - out: He says the vacancy rate in Kelowna was below one per cent after the tax began in two thousand and eighteen.
+- `2026-12-19:23`
+  - in:  The Cowboy Christmas Market will return to a one-day format in 2027.
+  - out: The Cowboy Christmas Market will return to a one-day format in two thousand and twenty-seven.
+- `2026-12-19:31`
+  - in:  Assisted living units fell by 19 in 2025/26, while long-term care beds rose by 82.
+  - out: Assisted living units fell by nineteen in 2025/26, while long-term care beds rose by eighty-two.
+- `2026-12-19:39`
+  - in:  Thompson Rivers University's Board of Governors has pushed its decision on closing the Williams Lake campus to June 2027.
+  - out: Thompson Rivers University's Board of Governors has pushed its decision on closing the Williams Lake campus to June two thousand and twenty-seven.
+- `2026-12-19:41`
+  - in:  Counters are hoping for another year of above-freezing conditions, after the 2022 count never got above minus 24 Celsius.
+  - out: Counters are hoping for another year of above-freezing conditions, after the two thousand and twenty-two count never got above minus twenty-four Celsius.
+- `2026-12-19:57`
+  - in:  The endowment now stands at $7,180,000, up from $100,000 when the foundation started in 2000.
+  - out: The endowment now stands at seven million one hundred and eighty thousand dollars, up from one hundred thousand dollars when the foundation started in two thousand.
+- `2026-12-19:59`
+  - in:  Local government staff developed it over several years, growing out of the CRD's 2020 Labour Market Strategy.
+  - out: Local government staff developed it over several years, growing out of the CRD's two thousand and twenty Labour Market Strategy.
+- `2026-12-19:63`
+  - in:  West Park Mall has been open in Quesnel since 1972 and has more than 20 stores, with just two vacancies.
+  - out: West Park Mall has been open in Quesnel since one thousand nine hundred and seventy-two and has more than twenty stores, with just two vacancies.
