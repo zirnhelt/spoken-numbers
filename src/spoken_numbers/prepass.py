@@ -256,7 +256,7 @@ class _Scanner:
             out_value, rule = value, ""
         else:
             out_value, rule = self._target(m, value)
-            partner = self._range_partner(m)
+            partner = self._range_partner(m, between=True)
             if partner is not None:
                 value2 = self._value(partner)
                 out2, _ = self._target(partner, value2)
@@ -271,12 +271,14 @@ class _Scanner:
         changed = out_value != value
         if not (changed or pre or neg or scale) and opts.hundreds != "never":
             in_range = m.start() in self.range_ends
-            if not in_range and opts.hundreds == "ranges":
+            if not in_range:
                 partner = self._range_partner(m, between=True)
                 if partner is not None:
                     self.range_ends.add(partner.start())
                     in_range = True
-            words = _hundreds_words(value) if in_range or opts.hundreds == "always" else None
+            # Alone, only 1,100-1,900 sound natural ("fifteen hundred", not "eighty-six hundred").
+            alone = opts.hundreds == "always" and value < 2000
+            words = _hundreds_words(value) if in_range or alone else None
             if words:
                 return self._emit(m, words, "number", "hundreds")
         if changed or (rule and "." in num):

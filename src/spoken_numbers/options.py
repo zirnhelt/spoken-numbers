@@ -27,8 +27,9 @@ class Options:
     year_style: "paired" (twenty twenty-six) or "cardinal" (left to voxnorm).
     identifiers: "leave" (COP31 as written) or "spell" (C O P thirty-one).
     locale: "en-CA", "en-US" or "en-GB"; decides "per cent" vs "percent".
-    hundreds: "ranges" (between 1,100 and 1,300 -> eleven hundred and thirteen
-        hundred), "always" (every 1,100-9,900 count) or "never".
+    hundreds: "always" (1,300 people -> thirteen hundred; range ends up to
+        9,900 too: 2,500 to 3,000 -> twenty-five hundred to three thousand),
+        "ranges" (only range ends) or "never".
     """
 
     round_above: int | None = 10_000
@@ -40,7 +41,7 @@ class Options:
     year_style: str = "paired"
     identifiers: str = "leave"
     locale: str = "en-CA"
-    hundreds: str = "ranges"
+    hundreds: str = "always"
 
     def __post_init__(self) -> None:
         for field, allowed in _CHOICES.items():
