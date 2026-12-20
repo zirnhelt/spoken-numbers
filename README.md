@@ -74,7 +74,7 @@ speak(text, Options.exact())     # never round
 | `year_style` | `"paired"` | "twenty twenty-six", "nineteen oh five", "two thousand and five"; `"cardinal"` leaves years to voxnorm. |
 | `identifiers` | `"leave"` | `"spell"`: COP31 → "C O P thirty-one". |
 | `locale` | `"en-CA"` | `"en-CA"` and `"en-GB"` say "per cent"; `"en-US"` says "percent". |
-| `hundreds` | `"ranges"` | Range ends from 1,100 to 9,900 in hundreds: "between 1,100 and 1,300" → "between eleven hundred and thirteen hundred". `"always"` does it for every such count; `"never"` says "one thousand one hundred". Whole thousands and money stay as they are. |
+| `hundreds` | `"always"` | Counts from 1,100 to 1,900 in hundreds: "1,300 people" → "thirteen hundred people". Range ends go up to 9,900: "2,500 to 3,000" → "twenty-five hundred to three thousand". `"ranges"` does it only for range ends; `"never"` says "one thousand three hundred". Whole thousands and money stay as they are. |
 
 ## Seeing why
 

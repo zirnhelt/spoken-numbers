@@ -49,7 +49,7 @@ def pp(text, opts=D):
         ("in 2000", "in two thousand"),
         ("2000 people came", "2000 people came"),
         ("since 1215,", "since twelve fifteen,"),
-        ("about 1500 metres", "about 1500 metres"),
+        ("about 1500 metres", "about fifteen hundred metres"),
         # decades
         ("the 1990s.", "the nineteen-nineties."),
         ("the 1970s and 80s.", "the nineteen-seventies and eighties."),

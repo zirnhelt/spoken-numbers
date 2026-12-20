@@ -90,13 +90,24 @@ def test_hundreds_style_in_ranges(text, expected):
     assert speak(text) == expected
 
 
-def test_hundreds_style_not_outside_ranges():
-    assert speak("Around 1,300 people attended.") == "Around one thousand three hundred people attended."
-    assert speak("the 1,100 people in town and 1,300 more") == (
-        "the one thousand one hundred people in town and one thousand three hundred more")
+def test_hundreds_style_alone_only_below_two_thousand():
+    assert speak("Around 1,300 people attended.") == "Around thirteen hundred people attended."
+    assert speak("over 8,600 homes") == "over eight thousand six hundred homes"
 
 
 def test_hundreds_option():
-    assert speak("Around 1,300 people", Options(hundreds="always")) == "Around thirteen hundred people"
+    assert speak("Around 1,300 people", Options(hundreds="ranges")) == (
+        "Around one thousand three hundred people")
+    assert speak("1,100 to 1,300 people", Options(hundreds="ranges")) == (
+        "eleven hundred to thirteen hundred people")
     assert speak("1,100 to 1,300 people", Options(hundreds="never")) == (
         "one thousand one hundred to one thousand three hundred people")
+
+
+# "between X and Y" is one range for rounding too: hedged once, not on each end.
+@pytest.mark.parametrize("text, expected", [
+    ("between 15,500 and 16,700 hectares", "between about sixteen thousand and seventeen thousand hectares"),
+    ("between 15,000 and 15,400 people", "between fifteen thousand and fifteen thousand four hundred people"),
+])
+def test_between_range_hedged_once(text, expected):
+    assert speak(text) == expected
