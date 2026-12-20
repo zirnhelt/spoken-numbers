@@ -66,6 +66,8 @@ _SCAN = re.compile(
 )
 # Joins the two ends of a range: "15,500 to 16,700", "$12,345 – $67,891".
 _RANGE_JOIN = re.compile(r"\s+(?:to|–|—|-)\s+")
+# "between 1,100 and 1,300": a range for hundreds-style, not for rounding.
+_BETWEEN_JOIN = re.compile(r"\s+and\s+")
 _FISCAL_SLASH_CUES = frozenset("in from for the fiscal year by until to of during".split())
 
 
@@ -86,6 +88,14 @@ def year_words(year: int, and_style: str = "british") -> str:
     if low == 0:
         return f"{_words_0_99(high)} hundred"
     return f"{_words_0_99(high)} " + (f"oh {_ONES[low]}" if low < 10 else _words_0_99(low))
+
+
+def _hundreds_words(value: Decimal) -> str | None:
+    """1300 -> thirteen hundred; None unless 1,100-9,900 and not a whole thousand."""
+    if value != value.to_integral_value() or not 1100 <= value <= 9900:
+        return None
+    n = int(value)
+    return None if n % 100 or n % 1000 == 0 else f"{_words_0_99(n // 100)} hundred"
 
 
 def _decade_words(token: str) -> str:
@@ -140,6 +150,8 @@ class _Scanner:
         self.text, self.opts, self.protected, self.spans = text, opts, protected, []
         # Second ends of ranges already decided by their first end: start -> (value or None, ...).
         self.range_plan: dict[int, Decimal | None] = {}
+        # Starts of second range ends, for hundreds-style ("eleven hundred to thirteen hundred").
+        self.range_ends: set[int] = set()
 
     def _emit(self, m: re.Match[str], out: str, category: str, rule: str) -> str:
         clean = out.replace(_HEDGE_MARK, "")
@@ -202,8 +214,10 @@ class _Scanner:
             return value.quantize(Decimal(1), rounding=ROUND_HALF_UP), "drop-cents"
         return value, ""
 
-    def _range_partner(self, m: re.Match[str]) -> re.Match[str] | None:
+    def _range_partner(self, m: re.Match[str], between: bool = False) -> re.Match[str] | None:
         join = _RANGE_JOIN.match(self.text, m.end())
+        if not join and between and _prev_words(self.text, m.start(), 1) == ["between"]:
+            join = _BETWEEN_JOIN.match(self.text, m.end())
         if not join:
             return None
         m2 = _SCAN.match(self.text, join.end())
@@ -255,6 +269,16 @@ class _Scanner:
                         rule = "range"  # hedge the range once, on its first end
 
         changed = out_value != value
+        if not (changed or pre or neg or scale) and opts.hundreds != "never":
+            in_range = m.start() in self.range_ends
+            if not in_range and opts.hundreds == "ranges":
+                partner = self._range_partner(m, between=True)
+                if partner is not None:
+                    self.range_ends.add(partner.start())
+                    in_range = True
+            words = _hundreds_words(value) if in_range or opts.hundreds == "always" else None
+            if words:
+                return self._emit(m, words, "number", "hundreds")
         if changed or (rule and "." in num):
             body = pre + _render_amount(out_value, scale)
         else:
