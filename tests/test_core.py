@@ -76,3 +76,27 @@ def test_idempotent_over_corpus(text):
 @pytest.mark.parametrize("text", ["No numbers here at all.", "会議は始まる", ""])
 def test_digit_free_text_unchanged(text):
     assert speak(text) == text
+
+
+# --- hundreds-style ranges ---------------------------------------------------
+@pytest.mark.parametrize("text, expected", [
+    ("He says between 1,100 and 1,300 is the sweet spot.",
+     "He says between eleven hundred and thirteen hundred is the sweet spot."),
+    ("1,100 to 1,300 people", "eleven hundred to thirteen hundred people"),
+    ("from 2,500 to 3,000 seats", "from twenty-five hundred to three thousand seats"),
+    ("between 1,000 and 2,000", "between one thousand and two thousand"),
+])
+def test_hundreds_style_in_ranges(text, expected):
+    assert speak(text) == expected
+
+
+def test_hundreds_style_not_outside_ranges():
+    assert speak("Around 1,300 people attended.") == "Around one thousand three hundred people attended."
+    assert speak("the 1,100 people in town and 1,300 more") == (
+        "the one thousand one hundred people in town and one thousand three hundred more")
+
+
+def test_hundreds_option():
+    assert speak("Around 1,300 people", Options(hundreds="always")) == "Around thirteen hundred people"
+    assert speak("1,100 to 1,300 people", Options(hundreds="never")) == (
+        "one thousand one hundred to one thousand three hundred people")
